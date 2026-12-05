@@ -12,7 +12,7 @@
     <meta name="description"
         content="Forge Softwares builds ultra-fast modern websites, business automation systems, AI chatbots, and custom digital packages for modern businesses.">
     <meta name="keywords"
-        content="Forge Softwares, What We Do, Packages Services, Forge Restaurant Digital System, Forge Real Estate Digital System, Forge Gym Automation System, Website Development, Business Automation, Business Automation Systems, AI Chatbots, Custom Software, Web Engineering, Restaurant Websites, Real Estate Websites, Gym Automation, Property Listings, Digital Menu, QR Menu Setup">
+        content="Forge Softwares, What We Do, Packages Services, Forge Restaurant Digital System, Forge Real Estate Digital System, Forge Gym Automation System, Forge Dental Clinic Digital System, Website Development, Business Automation, Business Automation Systems, AI Chatbots, Custom Software, Web Engineering, Restaurant Websites, Real Estate Websites, Dental Clinic Websites, Gym Automation, Property Listings, Digital Menu, QR Menu Setup">
     <meta name="author" content="Forge Softwares">
     <meta name="theme-color" content="#04101f">
     <meta name="color-scheme" content="dark light">
@@ -150,8 +150,7 @@
             "addressCountry": "IN"
           },
           "sameAs": [
-            "https://www.instagram.com/forgesoftwares?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
-            "https://www.facebook.com/share/1DL2d9EcCZ/?mibextid=wwXIfr"
+            "https://www.instagram.com/forgesoftwares_?utm_source=ig_web_button_share_sheet&evlk=ZDNlZDc0MzIxNw=="
           ]
         },
         {
@@ -246,7 +245,7 @@
           "@id": "https://forgesoftwares.in/#packages-services",
           "url": "https://forgesoftwares.in/#packages-services",
           "name": "Packages / Services – Forge Digital Systems | Forge Softwares",
-          "description": "Explore Forge Softwares packages: Forge Restaurant Digital System ($299 USD / ₹15,000 INR), Forge Real Estate Digital System ($699 USD / ₹35,000 INR), and Forge Gym Automation System ($99 USD / ₹8,500 INR), one-time payment.",
+          "description": "Explore Forge Softwares packages: Forge Restaurant Digital System ($299 USD / ₹15,000 INR), Forge Real Estate Digital System ($699 USD / ₹35,000 INR), Forge Gym Automation System ($99 USD / ₹8,500 INR), and Forge Dental Clinic Digital System ($499 USD / ₹42,500 INR), one-time payment.",
           "inLanguage": "en",
           "isPartOf": {
             "@id": "https://forgesoftwares.in/#website"
@@ -372,6 +371,16 @@
                   "description": "A complete digital growth and automation solution built for modern gyms and fitness centres. Establish a professional online presence, attract new members, manage enquiries and automate routine membership communication — all through one connected system."
                 },
                 "price": "99",
+                "priceCurrency": "USD"
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Forge Dental Clinic Digital System",
+                  "description": "An all-in-one digital solution for dental clinics featuring a professional clinic website, dental services showcase, dentist profiles, appointment booking system, WhatsApp integration, patient enquiry system, clinic gallery, Google Maps integration, basic SEO and 30-day technical support."
+                },
+                "price": "499",
                 "priceCurrency": "USD"
               }
             ]
@@ -2129,57 +2138,117 @@
             box-shadow: 0 18px 42px rgba(0, 0, 0, 0.16);
         }
 
-        /* Apple HIG Package Tile — Concentric Black Frame, Apple Motion & Specular Edge */
+        /* Apple HIG Package Tile — Compact Sizing, Black Framing & Animated Corner Gradient */
+        @property --forge-corner-angle {
+            syntax: '<angle>';
+            initial-value: 0deg;
+            inherits: false;
+        }
+
+        @keyframes forgeCornerSpin {
+            0% {
+                --forge-corner-angle: 0deg;
+            }
+
+            100% {
+                --forge-corner-angle: 360deg;
+            }
+        }
+
         .apple-package-card {
             font-family: var(--apple-font);
             background: #FFFFFF;
-            border: 1.5px solid #000000;
-            border-radius: 22px;
+            border-radius: 18px;
             color: #1d1d1f;
             position: relative;
             overflow: hidden;
+            isolation: isolate;
             contain: layout style paint;
-            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.92), 0 4px 18px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.06);
-            transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.42s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.28s ease;
+            box-shadow: 0 3px 14px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.06);
+            transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease;
         }
 
+        /* Crisp Black Perimeter + Animated Corner Gradient Border Mask */
         .apple-package-card::before {
             content: '';
             position: absolute;
-            inset: 0 0 auto 0;
-            height: 1px;
-            background: linear-gradient(90deg, transparent 10%, rgba(255, 255, 255, 0.95) 50%, transparent 90%);
-            opacity: 0.75;
+            inset: 0;
+            border-radius: inherit;
+            padding: 1.5px;
+            background: conic-gradient(from var(--forge-corner-angle, 0deg),
+                    #09090b 0deg,
+                    #09090b 32deg,
+                    #38bdf8 54deg,
+                    #818cf8 74deg,
+                    #09090b 98deg,
+                    #09090b 212deg,
+                    #38bdf8 234deg,
+                    #818cf8 254deg,
+                    #09090b 278deg,
+                    #09090b 360deg);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
             pointer-events: none;
+            animation: forgeCornerSpin 7s linear infinite;
+            z-index: 3;
+        }
+
+        /* Subtle Ambient Corner Glow Accent Inside Corners */
+        .apple-package-card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background:
+                radial-gradient(120px circle at 0% 0%, rgba(56, 189, 248, 0.12), transparent 70%),
+                radial-gradient(120px circle at 100% 100%, rgba(129, 140, 248, 0.12), transparent 70%);
+            opacity: 0.45;
+            pointer-events: none;
+            transition: opacity 0.35s ease;
+            z-index: 1;
+        }
+
+        .apple-package-card>* {
+            position: relative;
+            z-index: 2;
         }
 
         .apple-package-card:hover {
             background: #fcfcfd;
-            transform: translate3d(0, -5px, 0);
-            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 1), 0 22px 46px -14px rgba(0, 0, 0, 0.2), 0 3px 8px rgba(0, 0, 0, 0.06);
+            transform: translate3d(0, -4px, 0);
+            box-shadow: 0 20px 40px -14px rgba(0, 0, 0, 0.18), 0 3px 8px rgba(0, 0, 0, 0.06);
+        }
+
+        .apple-package-card:hover::before {
+            animation-duration: 3.5s;
+        }
+
+        .apple-package-card:hover::after {
+            opacity: 1;
         }
 
         .apple-package-card:active {
-            transform: translate3d(0, -1px, 0) scale(0.986);
+            transform: translate3d(0, -1px, 0) scale(0.985);
             transition-duration: 0.14s;
         }
 
         .apple-package-card:focus-visible {
-            outline: 2px solid #000000;
+            outline: 2px solid #0284c7;
             outline-offset: 3px;
         }
 
         .apple-package-card .apple-title {
-            font-size: 1.25rem;
-            line-height: 1.2;
-            letter-spacing: -0.024em;
+            font-size: 1rem;
+            line-height: 1.24;
+            letter-spacing: -0.02em;
             font-weight: 600;
             color: #1d1d1f;
             text-wrap: balance;
         }
 
         .apple-package-card .apple-eyebrow {
-            font-size: 0.6875rem;
+            font-size: 0.625rem;
             line-height: 1.2;
             letter-spacing: 0.08em;
             font-weight: 600;
@@ -2188,25 +2257,29 @@
         }
 
         .apple-package-card .apple-price {
-            font-size: clamp(2rem, 2.5vw, 2.25rem);
+            font-size: 1.625rem;
             line-height: 1.05;
-            letter-spacing: -0.036em;
+            letter-spacing: -0.032em;
             font-weight: 600;
             font-variant-numeric: tabular-nums;
             color: #000000;
         }
 
         .apple-package-card .apple-body {
-            font-size: 0.84375rem;
-            line-height: 1.54;
-            letter-spacing: -0.008em;
+            font-size: 0.78125rem;
+            line-height: 1.48;
+            letter-spacing: -0.006em;
             color: #424245;
             font-weight: 400;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
         }
 
         .apple-package-card .apple-muted {
             color: #6e6e73;
-            letter-spacing: -0.006em;
+            letter-spacing: -0.005em;
         }
 
         .apple-package-card .apple-divider {
@@ -2214,12 +2287,12 @@
         }
 
         .apple-package-card .apple-action-dot {
-            width: 28px;
-            height: 28px;
+            width: 24px;
+            height: 24px;
             border-radius: 9999px;
             background: #f5f5f7;
             color: #1d1d1f;
-            border: 1px solid rgba(0, 0, 0, 0.12);
+            border: 1px solid rgba(0, 0, 0, 0.14);
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -2236,7 +2309,10 @@
         @media (prefers-reduced-motion: reduce) {
 
             .apple-package-card,
+            .apple-package-card::before,
+            .apple-package-card::after,
             .apple-package-card .apple-action-dot {
+                animation: none !important;
                 transition: none !important;
             }
 
@@ -2760,7 +2836,7 @@
             transition-delay: 400ms !important;
         }
 
-        /* Minimal Spotlight Glow on Hover */
+        /* Interactive Depth Spotlight & 3D Elevation for 3 Core Service Cards */
         .card-spotlight {
             position: relative;
         }
@@ -2770,15 +2846,69 @@
             position: absolute;
             inset: -1px;
             border-radius: inherit;
-            background: radial-gradient(400px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(103, 232, 249, 0.18), transparent 60%);
+            background: radial-gradient(360px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(56, 189, 248, 0.22), transparent 60%);
             opacity: 0;
             pointer-events: none;
-            transition: opacity 0.3s ease;
+            transition: opacity 0.32s ease;
             z-index: 1;
         }
 
         .card-spotlight:hover::before {
             opacity: 1;
+        }
+
+        .service-depth-card {
+            position: relative;
+            overflow: hidden !important;
+            transform-style: preserve-3d;
+            transform: perspective(900px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg)) translate3d(0, 0, 0);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06), 4px 4px 0px #000000;
+            transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.38s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease;
+        }
+
+        .service-depth-card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background: linear-gradient(115deg, transparent 25%, rgba(255, 255, 255, 0.65) 48%, rgba(56, 189, 248, 0.14) 55%, transparent 72%);
+            transform: translateX(-115%);
+            transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        .service-depth-card:hover {
+            transform: perspective(900px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg)) translate3d(0, -6px, 0);
+            box-shadow: 0 22px 44px -14px rgba(0, 0, 0, 0.24), 6px 6px 0px #000000;
+        }
+
+        .service-depth-card:hover::after {
+            transform: translateX(115%);
+        }
+
+        .service-depth-card>* {
+            position: relative;
+            z-index: 3;
+        }
+
+        .service-depth-icon {
+            transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+        }
+
+        .service-depth-card:hover .service-depth-icon {
+            transform: translate3d(0, -3px, 16px) scale(1.08) rotate(-4deg);
+            box-shadow: 0 12px 24px -6px rgba(56, 189, 248, 0.4);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .service-depth-card,
+            .service-depth-card::after,
+            .service-depth-icon {
+                transition: none !important;
+                transform: none !important;
+            }
         }
 
         /* ═══════════════════════════════════════════════════════════════
@@ -4567,14 +4697,14 @@
         <section id="services-preview" itemscope itemtype="https://schema.org/WebPage"
             data-seo-title="Our Services | Website Development &amp; Business Automation – Forge Softwares"
             data-seo-description="Forge Softwares builds professional websites, business automation systems, AI chatbots and custom software to help businesses save time and grow."
-            class="py-16 sm:py-20 px-4 sm:px-8 lg:px-16 border-b-2 border-black bg-white text-black w-full relative z-20 bg-grid-light">
+            class="py-16 sm:py-24 px-4 sm:px-8 lg:px-12 border-b-2 border-black bg-white text-black w-full relative z-20 bg-grid-light">
             <meta itemprop="name"
                 content="Our Services | Website Development &amp; Business Automation – Forge Softwares">
             <meta itemprop="description"
                 content="Forge Softwares builds professional websites, business automation systems, AI chatbots and custom software to help businesses save time and grow.">
             <meta itemprop="url" content="https://forgesoftwares.in/#services-preview">
-            <div class="w-full max-w-7xl mx-auto">
-                <div class="text-center mb-12 sm:mb-16 reveal">
+            <div class="w-full max-w-6xl mx-auto">
+                <div class="text-center mb-12 sm:mb-14 reveal">
                     <div
                         class="inline-flex items-center gap-2 text-[10px] sm:text-xs font-bold text-white tracking-widest uppercase bg-black px-4 sm:px-5 py-2 rounded-full font-mono border-2 border-black mb-4 shadow-xl">
                         <i data-lucide="layers" class="w-3.5 h-3.5 text-white shrink-0"></i> Core Capabilities
@@ -4586,75 +4716,78 @@
                         Professional web and AI software built to help your business grow reliably.
                     </p>
                 </div>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 w-full max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-7 w-full">
                     <!-- 1. Premium Websites -->
                     <div
-                        class="card-light-contrast card-spotlight p-6 sm:p-7 flex flex-col justify-between cursor-default group reveal">
+                        class="card-light-contrast card-spotlight service-depth-card p-6 sm:p-7 flex flex-col justify-between cursor-default group reveal">
                         <div>
                             <div
-                                class="w-12 h-12 rounded-2xl bg-black text-white border-2 border-black flex items-center justify-center mb-5 font-extrabold group-hover:scale-105 transition-transform shadow-md">
+                                class="service-depth-icon w-12 h-12 rounded-2xl bg-black text-white border-2 border-black flex items-center justify-center mb-5 font-extrabold shadow-md">
                                 <i data-lucide="globe" class="w-6 h-6"></i>
                             </div>
                             <h3
                                 class="text-lg sm:text-xl font-extrabold text-black tracking-tight mb-2 uppercase font-bubbledot">
                                 Premium Websites</h3>
-                            <p class="text-xs text-black leading-relaxed font-sans font-medium">
+                            <p class="text-xs sm:text-[13px] text-neutral-700 leading-relaxed font-sans font-medium">
                                 Ultra-fast, responsive custom websites and landing pages engineered with modern
                                 high-craft code, zero bloat, and sub-100ms loading speeds.
                             </p>
                         </div>
                         <div
-                            class="mt-5 pt-4 border-t-2 border-black/10 flex items-center justify-between text-[11px] font-mono font-bold">
+                            class="mt-5 pt-4 border-t-2 border-black/10 flex items-center justify-between gap-2 flex-wrap text-[11px] font-mono font-bold">
                             <span class="text-black/70">Performance</span>
-                            <span class="text-black bg-black/5 px-2 py-0.5 rounded font-black">Sub-100ms • 100% Mobile
+                            <span class="text-black bg-black/5 px-2.5 py-0.5 rounded-md font-black">Sub-100ms • 100%
+                                Mobile
                                 &amp; Laptop</span>
                         </div>
                     </div>
 
                     <!-- 2. AI Bots -->
                     <div
-                        class="card-light-contrast card-spotlight p-6 sm:p-7 flex flex-col justify-between cursor-default group reveal reveal-delay-100">
+                        class="card-light-contrast card-spotlight service-depth-card p-6 sm:p-7 flex flex-col justify-between cursor-default group reveal reveal-delay-100">
                         <div>
                             <div
-                                class="w-12 h-12 rounded-2xl bg-black text-white border-2 border-black flex items-center justify-center mb-5 font-extrabold group-hover:scale-105 transition-transform shadow-md">
+                                class="service-depth-icon w-12 h-12 rounded-2xl bg-black text-white border-2 border-black flex items-center justify-center mb-5 font-extrabold shadow-md">
                                 <i data-lucide="bot" class="w-6 h-6"></i>
                             </div>
                             <h3
                                 class="text-lg sm:text-xl font-extrabold text-black tracking-tight mb-2 uppercase font-bubbledot">
                                 AI Bots</h3>
-                            <p class="text-xs text-black leading-relaxed font-sans font-medium">
+                            <p class="text-xs sm:text-[13px] text-neutral-700 leading-relaxed font-sans font-medium">
                                 Intelligent autonomous 24/7 AI assistants and bots trained on your business data to
                                 handle customer inquiries, capture leads, and automate workflows.
                             </p>
                         </div>
                         <div
-                            class="mt-5 pt-4 border-t-2 border-black/10 flex items-center justify-between text-[11px] font-mono font-bold">
+                            class="mt-5 pt-4 border-t-2 border-black/10 flex items-center justify-between gap-2 flex-wrap text-[11px] font-mono font-bold">
                             <span class="text-black/70">Availability</span>
-                            <span class="text-black bg-black/5 px-2 py-0.5 rounded font-black">24/7 Autonomous • Instant
+                            <span class="text-black bg-black/5 px-2.5 py-0.5 rounded-md font-black">24/7 Autonomous •
+                                Instant
                                 Response</span>
                         </div>
                     </div>
 
                     <!-- 3. Graphics Work & More -->
                     <div
-                        class="card-light-contrast card-spotlight p-6 sm:p-7 flex flex-col justify-between cursor-default group reveal reveal-delay-200">
+                        class="card-light-contrast card-spotlight service-depth-card p-6 sm:p-7 flex flex-col justify-between cursor-default group reveal reveal-delay-200">
                         <div>
                             <div
-                                class="w-12 h-12 rounded-2xl bg-black text-white border-2 border-black flex items-center justify-center mb-5 font-extrabold group-hover:scale-105 transition-transform shadow-md">
+                                class="service-depth-icon w-12 h-12 rounded-2xl bg-black text-white border-2 border-black flex items-center justify-center mb-5 font-extrabold shadow-md">
                                 <i data-lucide="palette" class="w-6 h-6"></i>
                             </div>
                             <h3
                                 class="text-lg sm:text-xl font-extrabold text-black tracking-tight mb-2 uppercase font-bubbledot">
                                 Graphics Work &amp; More</h3>
-                            <p class="text-xs text-black leading-relaxed font-sans font-medium">
+                            <p class="text-xs sm:text-[13px] text-neutral-700 leading-relaxed font-sans font-medium">
                                 Custom brand identity, high-craft logos, modern UI/UX design, marketing assets, and
                                 comprehensive digital creative solutions.
                             </p>
                         </div>
                         <div
-                            class="mt-5 pt-4 border-t-2 border-black/10 flex items-center justify-between text-[11px] font-mono font-bold">
+                            class="mt-5 pt-4 border-t-2 border-black/10 flex items-center justify-between gap-2 flex-wrap text-[11px] font-mono font-bold">
                             <span class="text-black/70">Creative Craft</span>
-                            <span class="text-black bg-black/5 px-2 py-0.5 rounded font-black">High Craft • Tailored
+                            <span class="text-black bg-black/5 px-2.5 py-0.5 rounded-md font-black">High Craft •
+                                Tailored
                                 Brand Identity</span>
                         </div>
                     </div>
@@ -4706,7 +4839,7 @@
         <section id="what-we-do" aria-labelledby="what-we-do-heading" itemscope itemtype="https://schema.org/WebPage"
             data-seo-title="What We Do – Website Development &amp; Business Automation | Forge Softwares"
             data-seo-description="Explore Forge Softwares' website development, business automation, AI chatbot and custom digital solutions for modern businesses."
-            class="py-16 sm:py-20 px-4 sm:px-8 lg:px-16 border-b-2 border-black bg-white text-black w-full relative z-20 bg-grid-light">
+            class="py-16 sm:py-24 px-4 sm:px-8 lg:px-12 border-b-2 border-black bg-white text-black w-full relative z-20 bg-grid-light">
             <meta itemprop="name"
                 content="What We Do – Website Development &amp; Business Automation | Forge Softwares">
             <meta itemprop="description"
@@ -4714,7 +4847,7 @@
             <meta itemprop="keywords"
                 content="Website Development, Business Automation, AI Chatbots, Custom Software, Restaurants, Gyms, Real Estate Companies, Construction Businesses">
             <meta itemprop="url" content="https://forgesoftwares.in/#what-we-do">
-            <div class="w-full max-w-5xl mx-auto">
+            <div class="w-full max-w-6xl mx-auto">
                 <div class="text-center mb-10 sm:mb-12 reveal">
                     <div
                         class="inline-flex items-center gap-2 text-[10px] sm:text-xs font-bold text-white tracking-widest uppercase bg-black px-4 sm:px-5 py-2 rounded-full font-mono border-2 border-black mb-4 shadow-xl">
@@ -4749,13 +4882,21 @@
                         </p>
                     </div>
                     <nav aria-label="Service Pages Internal Links"
-                        class="mt-6 pt-5 border-t-2 border-black/10 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-mono font-bold text-black">
-                        <a href="#services-preview" class="underline underline-offset-4 hover:opacity-75">Our Services
+                        class="mt-6 pt-5 border-t-2 border-black/10 flex flex-wrap items-center gap-2.5 text-xs font-mono font-bold text-black">
+                        <a href="#services-preview"
+                            class="px-3.5 py-1.5 rounded-full border border-black/15 bg-black/[0.03] hover:bg-black hover:text-white transition-colors">Our
+                            Services
                             &rarr;</a>
-                        <a href="#roadmap" class="underline underline-offset-4 hover:opacity-75">Process &rarr;</a>
-                        <a href="#packages-services" class="underline underline-offset-4 hover:opacity-75">Packages /
+                        <a href="#roadmap"
+                            class="px-3.5 py-1.5 rounded-full border border-black/15 bg-black/[0.03] hover:bg-black hover:text-white transition-colors">Process
+                            &rarr;</a>
+                        <a href="#packages-services"
+                            class="px-3.5 py-1.5 rounded-full border border-black/15 bg-black/[0.03] hover:bg-black hover:text-white transition-colors">Packages
+                            /
                             Services &rarr;</a>
-                        <a href="#contact" class="underline underline-offset-4 hover:opacity-75">Contact &rarr;</a>
+                        <a href="#contact"
+                            class="px-3.5 py-1.5 rounded-full border border-black/15 bg-black/[0.03] hover:bg-black hover:text-white transition-colors">Contact
+                            &rarr;</a>
                     </nav>
                 </article>
             </div>
@@ -4875,9 +5016,9 @@
 
         <!-- SECTION 4: OUR MANIFESTO (CLAUDE EDITORIAL DESIGN SYSTEM) -->
         <section id="manifesto"
-            class="manifesto-section py-20 sm:py-28 px-4 sm:px-8 lg:px-16 w-full relative z-20 border-b-2 border-black"
+            class="manifesto-section py-16 sm:py-24 px-4 sm:px-8 lg:px-12 w-full relative z-20 border-b-2 border-black"
             style="background-color: var(--claude-bg); color: var(--claude-ink);">
-            <div class="w-full max-w-5xl mx-auto">
+            <div class="w-full max-w-6xl mx-auto">
                 <!-- Section Header -->
                 <div class="text-center mb-14 sm:mb-20 reveal">
                     <div class="inline-flex items-center gap-2 text-[10px] sm:text-xs font-mono font-bold tracking-[0.2em] uppercase px-4 py-1.5 rounded-full border mb-6"
@@ -5127,7 +5268,7 @@
 
         <!-- SECTION 4.5: WEBSITE PROJECT ROADMAP (7 TO 9 DAYS PROCESS) -->
         <section id="roadmap"
-            class="roadmap-section py-20 sm:py-28 px-4 sm:px-8 lg:px-16 w-full relative z-20 border-b-2 border-black bg-white bg-grid-light">
+            class="roadmap-section py-16 sm:py-24 px-4 sm:px-8 lg:px-12 w-full relative z-20 border-b-2 border-black bg-white bg-grid-light">
             <div class="w-full max-w-6xl mx-auto">
                 <!-- Section Header -->
                 <div class="text-center mb-14 sm:mb-20 reveal">
@@ -5475,17 +5616,17 @@
         <section id="packages-services" aria-labelledby="packages-services-heading" itemscope
             itemtype="https://schema.org/WebPage"
             data-seo-title="Packages / Services – Forge Digital Systems | Forge Softwares"
-            data-seo-description="Explore Forge Softwares packages: Forge Restaurant Digital System ($299 USD / ₹15,000 INR), Forge Real Estate Digital System ($699 USD / ₹35,000 INR), and Forge Gym Automation System ($99 USD / ₹8,500 INR), one-time payment."
-            class="py-16 sm:py-24 px-4 sm:px-8 bg-[#f5f4f3] text-[#09090b] w-full border-b border-black/10 relative z-20"
+            data-seo-description="Explore Forge Softwares packages: Forge Restaurant Digital System ($299 USD / ₹15,000 INR), Forge Real Estate Digital System ($699 USD / ₹35,000 INR), Forge Gym Automation System ($99 USD / ₹8,500 INR), and Forge Dental Clinic Digital System ($499 USD / ₹42,500 INR), one-time payment."
+            class="py-16 sm:py-24 px-4 sm:px-8 lg:px-12 bg-[#f5f4f3] text-[#09090b] w-full border-b border-black/10 relative z-20"
             style="font-family: var(--apple-font);">
             <meta itemprop="name" content="Packages / Services – Forge Digital Systems | Forge Softwares">
             <meta itemprop="description"
-                content="Service packages including Forge Restaurant Digital System, Forge Real Estate Digital System, and Forge Gym Automation System with one-time payment pricing.">
+                content="Service packages including Forge Restaurant Digital System, Forge Real Estate Digital System, Forge Gym Automation System, and Forge Dental Clinic Digital System with one-time payment pricing.">
             <meta itemprop="url" content="https://forgesoftwares.in/#packages-services">
             <div class="w-full max-w-6xl mx-auto">
-                <!-- Clean Horizontal Header Row (Balances 3-Column Apple Grid Without Side Gaps) -->
+                <!-- Clean Horizontal Header Row -->
                 <div
-                    class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 mb-10 border-b border-black/10 reveal">
+                    class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-7 mb-8 border-b border-black/10 reveal">
                     <div class="max-w-xl">
                         <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#6e6e73] mb-2">
                             Packages / Services
@@ -5496,12 +5637,11 @@
                             Packages &amp; Services
                         </h2>
                         <p class="mt-3 text-[15px] text-[#6e6e73] leading-relaxed tracking-[-0.01em]">
-                            Select any package to view full details. Every package is a one-time payment with no
-                            monthly subscription.
+                            Click any package to view full details. One-time payment with no monthly subscription.
                         </p>
                     </div>
 
-                    <dl class="grid grid-cols-3 gap-6 sm:gap-8 text-xs shrink-0 pt-2 lg:pt-0 tracking-[-0.006em]">
+                    <dl class="grid grid-cols-3 gap-5 sm:gap-8 text-xs shrink-0 pt-2 lg:pt-0 tracking-[-0.006em]">
                         <div>
                             <dt class="text-[#6e6e73] mb-1">Billing</dt>
                             <dd class="font-semibold text-[#1d1d1f]">One-time payment</dd>
@@ -5518,49 +5658,50 @@
                     </dl>
                 </div>
 
-                <!-- 3-Column Symmetric Apple Package Cards Grid -->
-                <div id="packages-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5 items-stretch">
+                <!-- 4-Column Compact Animated Corner-Gradient Apple Package Cards -->
+                <div id="packages-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
                     <!-- Package Card 1: Forge Restaurant Digital System -->
                     <article itemscope itemtype="https://schema.org/Offer"
                         onclick="openPackageDetailModal('restaurant')"
-                        class="apple-package-card group w-full h-full p-6 sm:p-7 cursor-pointer flex flex-col justify-between reveal">
+                        class="apple-package-card group w-full h-full p-4 sm:p-5 cursor-pointer flex flex-col justify-between reveal">
                         <meta itemprop="priceCurrency" data-currency-code="true" content="INR">
                         <div>
                             <p class="apple-eyebrow">
                                 One-time payment
                             </p>
-                            <h3 itemprop="name" class="apple-title mt-2 min-h-[3rem]">
+                            <h3 itemprop="name" class="apple-title mt-1.5 min-h-[2.5rem]">
                                 Forge Restaurant Digital System
                             </h3>
-                            <div class="mt-3.5 pb-4 border-b apple-divider">
-                                <div class="flex items-baseline gap-2">
+                            <div class="mt-2.5 pb-3 border-b apple-divider">
+                                <div class="flex items-baseline gap-1.5">
                                     <span id="packagePrice-restaurant" itemprop="price" data-price-in="₹15,000"
                                         data-price-us="$299" class="apple-price">₹15,000</span>
-                                    <span class="apple-muted text-xs font-medium" data-price-in="INR"
+                                    <span class="apple-muted text-[11px] font-medium" data-price-in="INR"
                                         data-price-us="USD">INR</span>
                                 </div>
                                 <p id="packageCurrency-restaurant" data-currency-in="INR · No monthly subscription"
-                                    data-currency-us="USD · No monthly subscription" class="apple-muted text-xs mt-1.5">
+                                    data-currency-us="USD · No monthly subscription"
+                                    class="apple-muted text-[11px] mt-1">
                                     INR · No monthly subscription
                                 </p>
                             </div>
-                            <p itemprop="description" class="apple-body mt-4">
+                            <p itemprop="description" class="apple-body mt-3">
                                 An all-in-one digital solution designed to help restaurants establish a professional
                                 online presence, showcase their menu, receive customer enquiries and simplify customer
                                 interactions.
                             </p>
                         </div>
 
-                        <div class="mt-6 pt-4 border-t apple-divider flex items-center justify-between gap-3">
-                            <span class="apple-muted text-xs font-medium">
-                                7 included services
+                        <div class="mt-4 pt-3 border-t apple-divider flex items-center justify-between gap-2">
+                            <span class="apple-muted text-[11px] font-medium">
+                                7 services
                             </span>
                             <button type="button"
                                 onclick="event.stopPropagation(); openPackageDetailModal('restaurant')"
-                                class="inline-flex items-center gap-2 text-[12.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none focus-visible:underline">
+                                class="inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none focus-visible:underline">
                                 <span>View details</span>
                                 <span class="apple-action-dot" aria-hidden="true">
-                                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                                    <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
                                 </span>
                             </button>
                         </div>
@@ -5569,44 +5710,45 @@
                     <!-- Package Card 2: Forge Real Estate Digital System -->
                     <article itemscope itemtype="https://schema.org/Offer"
                         onclick="openPackageDetailModal('real-estate')"
-                        class="apple-package-card group w-full h-full p-6 sm:p-7 cursor-pointer flex flex-col justify-between reveal reveal-delay-100">
+                        class="apple-package-card group w-full h-full p-4 sm:p-5 cursor-pointer flex flex-col justify-between reveal reveal-delay-100">
                         <meta itemprop="priceCurrency" data-currency-code="true" content="INR">
                         <div>
                             <p class="apple-eyebrow">
                                 One-time payment
                             </p>
-                            <h3 itemprop="name" class="apple-title mt-2 min-h-[3rem]">
+                            <h3 itemprop="name" class="apple-title mt-1.5 min-h-[2.5rem]">
                                 Forge Real Estate Digital System
                             </h3>
-                            <div class="mt-3.5 pb-4 border-b apple-divider">
-                                <div class="flex items-baseline gap-2">
+                            <div class="mt-2.5 pb-3 border-b apple-divider">
+                                <div class="flex items-baseline gap-1.5">
                                     <span id="packagePrice-real-estate" itemprop="price" data-price-in="₹35,000"
                                         data-price-us="$699" class="apple-price">₹35,000</span>
-                                    <span class="apple-muted text-xs font-medium" data-price-in="INR"
+                                    <span class="apple-muted text-[11px] font-medium" data-price-in="INR"
                                         data-price-us="USD">INR</span>
                                 </div>
                                 <p id="packageCurrency-real-estate" data-currency-in="INR · No monthly subscription"
-                                    data-currency-us="USD · No monthly subscription" class="apple-muted text-xs mt-1.5">
+                                    data-currency-us="USD · No monthly subscription"
+                                    class="apple-muted text-[11px] mt-1">
                                     INR · No monthly subscription
                                 </p>
                             </div>
-                            <p itemprop="description" class="apple-body mt-4">
+                            <p itemprop="description" class="apple-body mt-3">
                                 An all-in-one digital solution designed for real estate agencies, property dealers and
                                 developers to showcase properties professionally, attract potential buyers and capture
                                 property enquiries through a dedicated online platform.
                             </p>
                         </div>
 
-                        <div class="mt-6 pt-4 border-t apple-divider flex items-center justify-between gap-3">
-                            <span class="apple-muted text-xs font-medium">
-                                11 included services
+                        <div class="mt-4 pt-3 border-t apple-divider flex items-center justify-between gap-2">
+                            <span class="apple-muted text-[11px] font-medium">
+                                11 services
                             </span>
                             <button type="button"
                                 onclick="event.stopPropagation(); openPackageDetailModal('real-estate')"
-                                class="inline-flex items-center gap-2 text-[12.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none focus-visible:underline">
+                                class="inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none focus-visible:underline">
                                 <span>View details</span>
                                 <span class="apple-action-dot" aria-hidden="true">
-                                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                                    <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
                                 </span>
                             </button>
                         </div>
@@ -5614,29 +5756,29 @@
 
                     <!-- Package Card 3: Forge Gym Automation System -->
                     <article itemscope itemtype="https://schema.org/Offer" onclick="openPackageDetailModal('gym')"
-                        class="apple-package-card group w-full h-full p-6 sm:p-7 cursor-pointer flex flex-col justify-between reveal reveal-delay-200">
+                        class="apple-package-card group w-full h-full p-4 sm:p-5 cursor-pointer flex flex-col justify-between reveal reveal-delay-200">
                         <meta itemprop="priceCurrency" data-currency-code="true" content="INR">
                         <div>
                             <p class="apple-eyebrow">
                                 One-time payment
                             </p>
-                            <h3 itemprop="name" class="apple-title mt-2 min-h-[3rem]">
+                            <h3 itemprop="name" class="apple-title mt-1.5 min-h-[2.5rem]">
                                 Forge Gym Automation System
                             </h3>
-                            <div class="mt-3.5 pb-4 border-b apple-divider">
-                                <div class="flex items-baseline gap-2">
+                            <div class="mt-2.5 pb-3 border-b apple-divider">
+                                <div class="flex items-baseline gap-1.5">
                                     <span id="packagePrice-gym" itemprop="price" data-price-in="₹8,500"
                                         data-price-us="$99" class="apple-price">₹8,500</span>
-                                    <span class="apple-muted text-xs font-medium" data-price-in="INR"
+                                    <span class="apple-muted text-[11px] font-medium" data-price-in="INR"
                                         data-price-us="USD">INR</span>
                                 </div>
                                 <p id="packageCurrency-gym" data-currency-in="INR · 30-day technical support"
                                     data-currency-us="USD · 30-day technical support"
-                                    class="apple-muted text-xs mt-1.5">
+                                    class="apple-muted text-[11px] mt-1">
                                     INR · 30-day technical support
                                 </p>
                             </div>
-                            <p itemprop="description" class="apple-body mt-4">
+                            <p itemprop="description" class="apple-body mt-3">
                                 A complete digital growth and automation solution built for modern gyms and fitness
                                 centres. Establish a professional online presence, attract new members, manage
                                 enquiries and automate routine membership communication — all through one connected
@@ -5644,15 +5786,60 @@
                             </p>
                         </div>
 
-                        <div class="mt-6 pt-4 border-t apple-divider flex items-center justify-between gap-3">
-                            <span class="apple-muted text-xs font-medium">
-                                12 included services
+                        <div class="mt-4 pt-3 border-t apple-divider flex items-center justify-between gap-2">
+                            <span class="apple-muted text-[11px] font-medium">
+                                12 services
                             </span>
                             <button type="button" onclick="event.stopPropagation(); openPackageDetailModal('gym')"
-                                class="inline-flex items-center gap-2 text-[12.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none focus-visible:underline">
+                                class="inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none focus-visible:underline">
                                 <span>View details</span>
                                 <span class="apple-action-dot" aria-hidden="true">
-                                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                                    <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+                                </span>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Package Card 4: Forge Dental Clinic Digital System -->
+                    <article itemscope itemtype="https://schema.org/Offer" onclick="openPackageDetailModal('dental')"
+                        class="apple-package-card group w-full h-full p-4 sm:p-5 cursor-pointer flex flex-col justify-between reveal reveal-delay-300">
+                        <meta itemprop="priceCurrency" data-currency-code="true" content="INR">
+                        <div>
+                            <p class="apple-eyebrow">
+                                One-time payment
+                            </p>
+                            <h3 itemprop="name" class="apple-title mt-1.5 min-h-[2.5rem]">
+                                Forge Dental Clinic Digital System
+                            </h3>
+                            <div class="mt-2.5 pb-3 border-b apple-divider">
+                                <div class="flex items-baseline gap-1.5">
+                                    <span id="packagePrice-dental" itemprop="price" data-price-in="₹42,500"
+                                        data-price-us="$499" class="apple-price">₹42,500</span>
+                                    <span class="apple-muted text-[11px] font-medium" data-price-in="INR"
+                                        data-price-us="USD">INR</span>
+                                </div>
+                                <p id="packageCurrency-dental" data-currency-in="INR · 30-day technical support"
+                                    data-currency-us="USD · 30-day technical support"
+                                    class="apple-muted text-[11px] mt-1">
+                                    INR · 30-day technical support
+                                </p>
+                            </div>
+                            <p itemprop="description" class="apple-body mt-3">
+                                An all-in-one digital solution for dental clinics featuring a clinic website, dental
+                                services showcase, dentist profiles, appointment booking, WhatsApp integration and
+                                patient enquiries.
+                            </p>
+                        </div>
+
+                        <div class="mt-4 pt-3 border-t apple-divider flex items-center justify-between gap-2">
+                            <span class="apple-muted text-[11px] font-medium">
+                                10 services
+                            </span>
+                            <button type="button" onclick="event.stopPropagation(); openPackageDetailModal('dental')"
+                                class="inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none focus-visible:underline">
+                                <span>View details</span>
+                                <span class="apple-action-dot" aria-hidden="true">
+                                    <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
                                 </span>
                             </button>
                         </div>
@@ -5663,7 +5850,7 @@
 
         <section id="contact"
             class="py-16 sm:py-24 px-4 sm:px-8 lg:px-12 bg-white text-black w-full border-b-2 border-black relative z-20">
-            <div class="w-full max-w-5xl mx-auto">
+            <div class="w-full max-w-6xl mx-auto">
                 <div class="text-center mb-12 sm:mb-16 reveal">
                     <div
                         class="inline-flex items-center gap-2 text-[10px] font-mono uppercase tracking-widest bg-emerald-100 text-emerald-900 border-2 border-black px-4 py-1.5 rounded-full mb-4 shadow-[2px_2px_0px_#000000]">
@@ -5769,22 +5956,17 @@
                     </div>
 
                     <!-- Bottom Bar: Operating Hours & Direct Action Button -->
-                    <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                         <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-neutral-700">
                             <span><strong>Hours:</strong> Mon – Sun · 9:00 AM – 9:00 PM IST</span>
                             <span class="hidden sm:inline text-black/30">•</span>
                             <div class="flex items-center gap-2">
-                                <a href="https://www.instagram.com/forgesoftwares?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                                <a href="https://www.instagram.com/forgesoftwares_?utm_source=ig_web_button_share_sheet&amp;evlk=ZDNlZDc0MzIxNw=="
                                     target="_blank" rel="noopener noreferrer"
-                                    class="w-7 h-7 rounded-lg border border-black flex items-center justify-center hover:bg-black hover:text-white transition-all"
-                                    aria-label="Instagram">
+                                    class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg border border-black hover:bg-black hover:text-white transition-all"
+                                    aria-label="Instagram (@forgesoftwares_)">
                                     <i class="fa-brands fa-instagram text-xs"></i>
-                                </a>
-                                <a href="https://www.facebook.com/share/1DL2d9EcCZ/?mibextid=wwXIfr" target="_blank"
-                                    rel="noopener noreferrer"
-                                    class="w-7 h-7 rounded-lg border border-black flex items-center justify-center hover:bg-black hover:text-white transition-all"
-                                    aria-label="Facebook">
-                                    <i class="fa-brands fa-facebook-f text-xs"></i>
+                                    <span class="font-bold">@forgesoftwares_</span>
                                 </a>
                             </div>
                         </div>
@@ -5800,7 +5982,7 @@
         </section>
 
         <section id="about"
-            class="py-20 sm:py-24 px-4 sm:px-5 relative bg-white text-black w-full border-b-2 border-black bg-grid-light">
+            class="py-16 sm:py-24 px-4 sm:px-8 lg:px-12 relative bg-white text-black w-full border-b-2 border-black bg-grid-light">
             <div
                 class="w-full max-w-3xl mx-auto card-light-contrast rounded-[2rem] sm:rounded-[2.5rem] p-6 sm:p-12 text-center reveal border-4 border-black shadow-2xl">
                 <div
@@ -5949,14 +6131,7 @@
             <!-- Footer Bottom: Socials & Legal/Copyright -->
             <div class="footer-bottom">
                 <div class="socials">
-                    <a href="https://www.facebook.com/share/1DL2d9EcCZ/?mibextid=wwXIfr" target="_blank"
-                        rel="noopener noreferrer" aria-label="Facebook">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                            <path
-                                d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95C18.05 21.45 22 17.19 22 12z" />
-                        </svg>
-                    </a>
-                    <a href="https://www.instagram.com/forgesoftwares?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                    <a href="https://www.instagram.com/forgesoftwares_?utm_source=ig_web_button_share_sheet&amp;evlk=ZDNlZDc0MzIxNw=="
                         target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path
@@ -6022,6 +6197,8 @@
                                 <option value="Forge Real Estate Digital System">Forge Real Estate Digital System
                                 </option>
                                 <option value="Forge Gym Automation System">Forge Gym Automation System</option>
+                                <option value="Forge Dental Clinic Digital System">Forge Dental Clinic Digital System
+                                </option>
                             </select>
                             <div
                                 class="absolute right-3.5 top-1/2 -translate-y-1/2 text-black pointer-events-none z-20">
@@ -6930,6 +7107,156 @@
                         </button>
                     </div>
                 </div>
+
+                <!-- Detail Panel 4: Forge Dental Clinic Digital System -->
+                <div id="pkgDetail-dental" class="hidden" style="font-family: var(--apple-font);">
+                    <div class="pb-5 pr-10 border-b border-black/10">
+                        <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#6e6e73]">
+                            Package Details
+                        </p>
+                        <div class="mt-2 flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2">
+                            <h3 class="font-serif text-2xl sm:text-3xl font-normal tracking-tight text-[#1d1d1f]">
+                                Forge Dental Clinic Digital System
+                            </h3>
+                            <div class="shrink-0 sm:text-right">
+                                <span id="pkgModalPrice-dental" data-price-in="₹42,500" data-price-us="$499"
+                                    class="text-2xl sm:text-3xl font-semibold tracking-tight tabular-nums text-[#000000]">₹42,500</span>
+                                <p data-currency-in="INR · One-time payment" data-currency-us="USD · One-time payment"
+                                    class="text-xs font-medium text-[#6e6e73] mt-0.5 whitespace-nowrap">
+                                    INR · One-time payment
+                                </p>
+                            </div>
+                        </div>
+                        <p class="mt-3 text-[13.5px] text-[#424245] leading-relaxed">
+                            An all-in-one digital solution for dental clinics featuring a professional dental clinic
+                            website, dental services showcase, dentist profiles, appointment booking system, WhatsApp
+                            integration, patient enquiry system, clinic gallery and Google Maps integration.
+                        </p>
+                    </div>
+
+                    <div class="mt-5">
+                        <h4 class="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6e6e73] mb-3">
+                            What's Included
+                        </h4>
+                        <ul class="divide-y divide-black/[0.06] text-[13px]">
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Professional Dental Clinic Website</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Modern, responsive website presenting your clinic, services, contact details and
+                                    location.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Dental Services Showcase</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Clear sections presenting dental treatments, procedures and care options.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Dentist Profiles</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Dedicated profile sections introducing your dentists, qualifications and areas of
+                                    care.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Appointment Booking System</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Allow patients to request and schedule clinic appointments directly through the
+                                    website.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>WhatsApp Integration</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Connect your website with WhatsApp so patients can message the clinic directly.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Patient Enquiry System</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Enable prospective and existing patients to submit treatment enquiries online.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Clinic Gallery</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Display photographs of your dental clinic interior, rooms and facilities.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Google Maps Integration</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Show the clinic's exact location so patients can easily find directions.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Basic SEO</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Essential search engine optimisation setup to help your dental clinic appear in
+                                    searches.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>30-Day Technical Support</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Technical assistance and support for 30 days after delivery.
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div
+                        class="mt-6 pt-5 border-t border-black/10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                        <p class="text-xs font-medium text-[#6e6e73]">
+                            One-time payment &middot; No monthly subscription for the listed package.
+                        </p>
+                        <button type="button" onclick="requestPackageFromModal('Forge Dental Clinic Digital System')"
+                            class="inline-flex items-center justify-center py-2.5 px-6 rounded-full bg-[#09090b] text-white text-xs sm:text-[13px] font-semibold tracking-wide hover:bg-neutral-800 transition-colors cursor-pointer whitespace-nowrap">
+                            Get Started / Request This Package
+                        </button>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
@@ -7138,7 +7465,9 @@
                     realEstateDigitalSystem: "₹35,000",
                     realEstateCurrencyNote: "INR · No monthly subscription",
                     gymAutomationSystem: "₹8,500",
-                    gymCurrencyNote: "INR · 30-day technical support"
+                    gymCurrencyNote: "INR · 30-day technical support",
+                    dentalClinicDigitalSystem: "₹42,500",
+                    dentalCurrencyNote: "INR · 30-day technical support"
                 }
             },
             US: {
@@ -7155,7 +7484,9 @@
                     realEstateDigitalSystem: "$699",
                     realEstateCurrencyNote: "USD · No monthly subscription",
                     gymAutomationSystem: "$99",
-                    gymCurrencyNote: "USD · 30-day technical support"
+                    gymCurrencyNote: "USD · 30-day technical support",
+                    dentalClinicDigitalSystem: "$499",
+                    dentalCurrencyNote: "USD · 30-day technical support"
                 }
             }
         };
@@ -7211,6 +7542,12 @@
 
             const gymCurrencyEl = document.getElementById("packageCurrency-gym");
             if (gymCurrencyEl) gymCurrencyEl.textContent = regData.prices.gymCurrencyNote;
+
+            const dentalPriceEl = document.getElementById("packagePrice-dental");
+            if (dentalPriceEl) dentalPriceEl.textContent = regData.prices.dentalClinicDigitalSystem;
+
+            const dentalCurrencyEl = document.getElementById("packageCurrency-dental");
+            if (dentalCurrencyEl) dentalCurrencyEl.textContent = regData.prices.dentalCurrencyNote;
 
             const heroStartEl = document.getElementById("heroStartingPrice");
             if (heroStartEl) heroStartEl.textContent = regData.heroStart;
@@ -7544,6 +7881,7 @@
                         'Forge Restaurant Digital System': 'Forge Restaurant Digital System',
                         'Forge Real Estate Digital System': 'Forge Real Estate Digital System',
                         'Forge Gym Automation System': 'Forge Gym Automation System',
+                        'Forge Dental Clinic Digital System': 'Forge Dental Clinic Digital System',
                         pro: 'Consultation Call'
                     };
                     contextField.value = contextMap[preferredInterest] || preferredInterest || 'Consultation Call';
@@ -7588,7 +7926,8 @@
                 const panels = {
                     'restaurant': document.getElementById('pkgDetail-restaurant'),
                     'real-estate': document.getElementById('pkgDetail-real-estate'),
-                    'gym': document.getElementById('pkgDetail-gym')
+                    'gym': document.getElementById('pkgDetail-gym'),
+                    'dental': document.getElementById('pkgDetail-dental')
                 };
                 Object.entries(panels).forEach(([key, panel]) => {
                     if (panel) panel.classList.toggle('hidden', key !== pkgKey);
@@ -8312,6 +8651,37 @@
                 }, { rootMargin: '600px 0px' });
                 const siteFooter = document.querySelector('.site-footer');
                 if (siteFooter) footerMediaObserver.observe(siteFooter);
+            }
+
+            // Interactive 3D Depth & Spotlight on 3 Core Capabilities Cards
+            const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (!prefersReducedMotion) {
+                document.querySelectorAll('#services-preview .service-depth-card').forEach((card) => {
+                    let cardRaf = null;
+                    card.addEventListener('pointermove', (e) => {
+                        if (e.pointerType && e.pointerType !== 'mouse' && e.pointerType !== 'pen') return;
+                        const clientX = e.clientX;
+                        const clientY = e.clientY;
+                        if (cardRaf) cancelAnimationFrame(cardRaf);
+                        cardRaf = requestAnimationFrame(() => {
+                            const rect = card.getBoundingClientRect();
+                            const x = clientX - rect.left;
+                            const y = clientY - rect.top;
+                            const tiltX = (((y / rect.height) - 0.5) * -7).toFixed(2);
+                            const tiltY = (((x / rect.width) - 0.5) * 7).toFixed(2);
+                            card.style.setProperty('--mouse-x', `${x.toFixed(1)}px`);
+                            card.style.setProperty('--mouse-y', `${y.toFixed(1)}px`);
+                            card.style.setProperty('--tilt-x', `${tiltX}deg`);
+                            card.style.setProperty('--tilt-y', `${tiltY}deg`);
+                            cardRaf = null;
+                        });
+                    }, { passive: true });
+                    card.addEventListener('pointerleave', () => {
+                        if (cardRaf) cancelAnimationFrame(cardRaf);
+                        card.style.setProperty('--tilt-x', '0deg');
+                        card.style.setProperty('--tilt-y', '0deg');
+                    }, { passive: true });
+                });
             }
         });
     </script>
