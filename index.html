@@ -12,7 +12,7 @@
     <meta name="description"
         content="Forge Softwares builds ultra-fast modern websites, business automation systems, AI chatbots, and custom digital packages for modern businesses.">
     <meta name="keywords"
-        content="Forge Softwares, What We Do, Packages Services, Forge Restaurant Digital System, Forge Real Estate Digital System, Forge Gym Automation System, Forge Dental Clinic Digital System, Website Development, Business Automation, Business Automation Systems, AI Chatbots, Custom Software, Web Engineering, Restaurant Websites, Real Estate Websites, Dental Clinic Websites, Gym Automation, Property Listings, Digital Menu, QR Menu Setup">
+        content="Forge Softwares, What We Do, Packages Services, Website Development Packages, Basic Website, Pro Website, Premium Animated Website, Custom Promotional Posters, Forge Restaurant Digital System, Forge Real Estate Digital System, Forge Gym Automation System, Forge Dental Clinic Digital System, Website Development, Business Automation, Business Automation Systems, AI Chatbots, Custom Software, Web Engineering, Restaurant Websites, Real Estate Websites, Dental Clinic Websites, Gym Automation, Property Listings, Digital Menu, QR Menu Setup">
     <meta name="author" content="Forge Softwares">
     <meta name="theme-color" content="#04101f">
     <meta name="color-scheme" content="dark light">
@@ -55,7 +55,6 @@
     <link rel="dns-prefetch" href="https://images.unsplash.com">
     <link rel="dns-prefetch" href="https://images.higgs.ai">
     <link rel="dns-prefetch" href="https://d8j0ntlcm91z4.cloudfront.net">
-    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
     <link rel="dns-prefetch" href="https://db.onlinewebfonts.com">
 
     <!-- Non-Blocking Inline Entrance Init Script (Bot-Safe for Instant FCP) -->
@@ -75,16 +74,6 @@
 
     <!-- Lucide Icons Library v0.344.0 (Deferred Non-blocking) -->
     <script src="https://cdn.jsdelivr.net/npm/lucide@0.344.0/dist/umd/lucide.min.js" defer></script>
-
-    <!-- Font Awesome 6.5.2 (High-Speed Non-blocking Async CSS Loading) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
-    <noscript>
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-            integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
-            crossorigin="anonymous" referrerpolicy="no-referrer" />
-    </noscript>
 
     <!-- Typography System: High-Speed Non-blocking Font Loading (FCP < 1.0s) -->
     <link rel="stylesheet"
@@ -382,6 +371,36 @@
                 },
                 "price": "499",
                 "priceCurrency": "USD"
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Basic Website",
+                  "description": "A professional single-page website designed for individuals, startups and small businesses, featuring custom structure, Home/About/Services/Contact sections, WhatsApp integration, basic SEO setup, 1st-year domain registration, 5 complimentary custom promotional posters and 30-day technical support."
+                },
+                "price": "299",
+                "priceCurrency": "USD"
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Pro Website",
+                  "description": "A complete multi-page custom website for growing businesses featuring dedicated pages, image and video integration, contact forms, WhatsApp and social media integration, on-page SEO, performance optimisation, 1st-year domain registration, 5 complimentary custom promotional posters and 30-day technical support."
+                },
+                "price": "599",
+                "priceCurrency": "USD"
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Premium Website",
+                  "description": "A flagship custom animated and motion-based website featuring smooth motion choreography, micro-interactions, visual depth layers, advanced performance optimisation, priority WhatsApp support, on-page SEO, 1st-year domain registration, 5 complimentary custom promotional posters and 30-day technical support."
+                },
+                "price": "1500",
+                "priceCurrency": "USD"
               }
             ]
           }
@@ -453,6 +472,7 @@
         #manifesto,
         #roadmap,
         #packages-services,
+        #website-development,
         #testimonials,
         #contact,
         footer.site-footer {
@@ -1609,8 +1629,7 @@
             animation: ent-rise 0.5s var(--e-quint) 0.28s both;
         }
 
-        .anim.play .cta a,
-        .anim.play .planet-switcher-tabs {
+        .anim.play .cta a {
             --rise: calc(6 * var(--u));
             animation: ent-settle 0.45s var(--e-quint) 0.34s both;
         }
@@ -1882,8 +1901,7 @@
                 --vshift: 0px;
             }
 
-            .stage,
-            .spider-stage-legacy {
+            .stage {
                 min-height: auto !important;
                 height: auto !important;
                 background-color: #f5f4f3 !important;
@@ -1891,8 +1909,7 @@
             }
 
             /* Pure bright ambient light on mobile: zero dark overlay */
-            .stage::after,
-            .spider-stage-legacy::after {
+            .stage::after {
                 display: none !important;
             }
 
@@ -1919,8 +1936,7 @@
                 top: 0;
             }
 
-            .copy,
-            .spider-stage-legacy .copy {
+            .copy {
                 padding: 6px 14px 2px !important;
                 min-height: auto !important;
                 height: auto !important;
@@ -2212,6 +2228,32 @@
         .apple-package-card>* {
             position: relative;
             z-index: 2;
+        }
+
+        .apple-package-card .apple-card-footer {
+            position: static;
+            z-index: 2;
+        }
+
+        .apple-card-trigger {
+            position: relative;
+        }
+
+        .apple-card-trigger::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            z-index: 4;
+        }
+
+        .apple-card-trigger:focus-visible {
+            outline: none;
+        }
+
+        .apple-card-trigger:focus-visible::after {
+            outline: 2px solid #09090b;
+            outline-offset: -3px;
         }
 
         .apple-package-card:hover {
@@ -2773,50 +2815,6 @@
 
         #backToTopBtn:active {
             transform: translateY(0) scale(0.94);
-        }
-
-        /* Fluid custom styled ROI slider */
-        input[type="range"]#roiSpeedRange {
-            -webkit-appearance: none;
-            appearance: none;
-            width: 100%;
-            height: 6px;
-            border-radius: 999px;
-            background: linear-gradient(to right, #67e8f9 0%, #67e8f9 var(--range-progress, 45%), rgba(255, 255, 255, 0.15) var(--range-progress, 45%), rgba(255, 255, 255, 0.15) 100%);
-            outline: none;
-            transition: background 0.1s ease;
-        }
-
-        input[type="range"]#roiSpeedRange::-webkit-slider-thumb {
-            -webkit-appearance: none;
-            appearance: none;
-            width: 22px;
-            height: 22px;
-            border-radius: 50%;
-            background: #ffffff;
-            border: 2.5px solid #04101f;
-            box-shadow: 0 0 14px rgba(103, 232, 249, 0.9), 0 2px 6px rgba(0, 0, 0, 0.5);
-            cursor: pointer;
-            transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.15s ease;
-        }
-
-        input[type="range"]#roiSpeedRange::-webkit-slider-thumb:hover {
-            transform: scale(1.18);
-            box-shadow: 0 0 20px rgba(103, 232, 249, 1), 0 4px 10px rgba(0, 0, 0, 0.7);
-        }
-
-        input[type="range"]#roiSpeedRange::-webkit-slider-thumb:active {
-            transform: scale(1.08);
-        }
-
-        input[type="range"]#roiSpeedRange::-moz-range-thumb {
-            width: 22px;
-            height: 22px;
-            border-radius: 50%;
-            background: #ffffff;
-            border: 2.5px solid #04101f;
-            box-shadow: 0 0 14px rgba(103, 232, 249, 0.9);
-            cursor: pointer;
         }
 
         /* Staggered Scroll-Reveal Delays */
@@ -4663,8 +4661,8 @@
                     <div class="col rule my-1.5"><span></span></div>
                     <p class="col lede max-w-xl mx-auto mb-2.5 text-xs sm:text-sm font-medium">
                         We build ultra-fast, modern websites and smart AI assistants that help your business grow.
-                        Transparent pricing starts at <span id="heroStartingPrice" data-price-in="₹8,500"
-                            data-price-us="$99">₹8,500</span>. Start your project
+                        Transparent pricing starts at <span id="heroStartingPrice" data-price-in="₹5,000"
+                            data-price-us="$99">₹5,000</span>. Start your project
                         today!
                     </p>
                     <div class="col cta flex flex-wrap items-center justify-center gap-3 mb-1">
@@ -4894,6 +4892,9 @@
                             class="px-3.5 py-1.5 rounded-full border border-black/15 bg-black/[0.03] hover:bg-black hover:text-white transition-colors">Packages
                             /
                             Services &rarr;</a>
+                        <a href="#website-development"
+                            class="px-3.5 py-1.5 rounded-full border border-black/15 bg-black/[0.03] hover:bg-black hover:text-white transition-colors">Website
+                            Packages &rarr;</a>
                         <a href="#contact"
                             class="px-3.5 py-1.5 rounded-full border border-black/15 bg-black/[0.03] hover:bg-black hover:text-white transition-colors">Contact
                             &rarr;</a>
@@ -4913,15 +4914,29 @@
                         <div class="flex items-center -space-x-2 mr-3 shrink-0">
                             <div
                                 class="w-6 sm:w-7 h-6 sm:h-7 rounded-full bg-white text-black border border-black flex items-center justify-center text-xs font-bold">
-                                <i class="fa-brands fa-microsoft"></i>
+                                <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                                    <rect x="1" y="1" width="6" height="6" rx="0.5" />
+                                    <rect x="9" y="1" width="6" height="6" rx="0.5" />
+                                    <rect x="1" y="9" width="6" height="6" rx="0.5" />
+                                    <rect x="9" y="9" width="6" height="6" rx="0.5" />
+                                </svg>
                             </div>
                             <div
                                 class="w-6 sm:w-7 h-6 sm:h-7 rounded-full bg-white text-black border border-black flex items-center justify-center text-xs font-bold">
-                                <i class="fa-brands fa-amazon"></i>
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                                    aria-hidden="true">
+                                    <path d="M4 15c5 3.5 11 3.5 16-0.5" />
+                                    <path d="M17.5 12.5l3 .5-.8 3" />
+                                    <path d="M9.5 11.5a2.5 2.5 0 1 1 5 0v2.5h-3a2 2 0 1 1 0-4h3" />
+                                </svg>
                             </div>
                             <div
                                 class="w-6 sm:w-7 h-6 sm:h-7 rounded-full bg-white text-black border border-black flex items-center justify-center text-xs font-bold">
-                                <i class="fa-brands fa-google"></i>
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path
+                                        d="M12.24 10.285V14.4h6.806c-.275 1.765-2.056 5.174-6.806 5.174-4.095 0-7.439-3.389-7.439-7.574s3.345-7.574 7.439-7.574c2.33 0 3.891.989 4.785 1.849l3.254-3.138C18.189 1.186 15.479 0 12.24 0c-6.635 0-12 5.365-12 12s5.365 12 12 12c6.926 0 11.52-4.869 11.52-11.726 0-.788-.085-1.39-.189-1.989H12.24z" />
+                                </svg>
                             </div>
                         </div>
                         <span class="text-[10px] sm:text-xs font-mono font-extrabold">Trusted by Work</span>
@@ -5489,9 +5504,9 @@
                             class="text-[10px] sm:text-[11px] font-mono font-black uppercase tracking-widest text-neutral-600 block mb-2">
                             CHECKLIST · STEP 3
                         </span>
-                        <h4 class="text-xl sm:text-2xl font-bold text-black mb-5 font-sans">
+                        <h3 class="text-xl sm:text-2xl font-bold text-black mb-5 font-sans">
                             Details to collect from every client
-                        </h4>
+                        </h3>
                         <div
                             class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-neutral-800 font-medium">
                             <div class="flex items-center gap-2.5">
@@ -5559,9 +5574,9 @@
                             class="text-[10px] sm:text-[11px] font-mono font-black uppercase tracking-widest text-rose-900 block mb-2">
                             CHECKLIST · STEPS 5 TO 7
                         </span>
-                        <h4 class="text-xl sm:text-2xl font-bold text-black mb-5 font-sans">
+                        <h3 class="text-xl sm:text-2xl font-bold text-black mb-5 font-sans">
                             Before going live
-                        </h4>
+                        </h3>
                         <div
                             class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-neutral-800 font-medium">
                             <div class="flex items-center gap-2.5">
@@ -5662,8 +5677,7 @@
                 <div id="packages-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
                     <!-- Package Card 1: Forge Restaurant Digital System -->
                     <article itemscope itemtype="https://schema.org/Offer"
-                        onclick="openPackageDetailModal('restaurant')"
-                        class="apple-package-card group w-full h-full p-4 sm:p-5 cursor-pointer flex flex-col justify-between reveal">
+                        class="apple-package-card group w-full h-full p-4 sm:p-5 flex flex-col justify-between reveal">
                         <meta itemprop="priceCurrency" data-currency-code="true" content="INR">
                         <div>
                             <p class="apple-eyebrow">
@@ -5692,13 +5706,13 @@
                             </p>
                         </div>
 
-                        <div class="mt-4 pt-3 border-t apple-divider flex items-center justify-between gap-2">
+                        <div
+                            class="apple-card-footer mt-4 pt-3 border-t apple-divider flex items-center justify-between gap-2">
                             <span class="apple-muted text-[11px] font-medium">
                                 7 services
                             </span>
-                            <button type="button"
-                                onclick="event.stopPropagation(); openPackageDetailModal('restaurant')"
-                                class="inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none focus-visible:underline">
+                            <button type="button" onclick="openPackageDetailModal('restaurant')"
+                                class="apple-card-trigger inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none">
                                 <span>View details</span>
                                 <span class="apple-action-dot" aria-hidden="true">
                                     <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
@@ -5709,8 +5723,7 @@
 
                     <!-- Package Card 2: Forge Real Estate Digital System -->
                     <article itemscope itemtype="https://schema.org/Offer"
-                        onclick="openPackageDetailModal('real-estate')"
-                        class="apple-package-card group w-full h-full p-4 sm:p-5 cursor-pointer flex flex-col justify-between reveal reveal-delay-100">
+                        class="apple-package-card group w-full h-full p-4 sm:p-5 flex flex-col justify-between reveal reveal-delay-100">
                         <meta itemprop="priceCurrency" data-currency-code="true" content="INR">
                         <div>
                             <p class="apple-eyebrow">
@@ -5739,13 +5752,13 @@
                             </p>
                         </div>
 
-                        <div class="mt-4 pt-3 border-t apple-divider flex items-center justify-between gap-2">
+                        <div
+                            class="apple-card-footer mt-4 pt-3 border-t apple-divider flex items-center justify-between gap-2">
                             <span class="apple-muted text-[11px] font-medium">
                                 11 services
                             </span>
-                            <button type="button"
-                                onclick="event.stopPropagation(); openPackageDetailModal('real-estate')"
-                                class="inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none focus-visible:underline">
+                            <button type="button" onclick="openPackageDetailModal('real-estate')"
+                                class="apple-card-trigger inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none">
                                 <span>View details</span>
                                 <span class="apple-action-dot" aria-hidden="true">
                                     <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
@@ -5755,8 +5768,8 @@
                     </article>
 
                     <!-- Package Card 3: Forge Gym Automation System -->
-                    <article itemscope itemtype="https://schema.org/Offer" onclick="openPackageDetailModal('gym')"
-                        class="apple-package-card group w-full h-full p-4 sm:p-5 cursor-pointer flex flex-col justify-between reveal reveal-delay-200">
+                    <article itemscope itemtype="https://schema.org/Offer"
+                        class="apple-package-card group w-full h-full p-4 sm:p-5 flex flex-col justify-between reveal reveal-delay-200">
                         <meta itemprop="priceCurrency" data-currency-code="true" content="INR">
                         <div>
                             <p class="apple-eyebrow">
@@ -5786,12 +5799,13 @@
                             </p>
                         </div>
 
-                        <div class="mt-4 pt-3 border-t apple-divider flex items-center justify-between gap-2">
+                        <div
+                            class="apple-card-footer mt-4 pt-3 border-t apple-divider flex items-center justify-between gap-2">
                             <span class="apple-muted text-[11px] font-medium">
                                 12 services
                             </span>
-                            <button type="button" onclick="event.stopPropagation(); openPackageDetailModal('gym')"
-                                class="inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none focus-visible:underline">
+                            <button type="button" onclick="openPackageDetailModal('gym')"
+                                class="apple-card-trigger inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none">
                                 <span>View details</span>
                                 <span class="apple-action-dot" aria-hidden="true">
                                     <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
@@ -5801,8 +5815,8 @@
                     </article>
 
                     <!-- Package Card 4: Forge Dental Clinic Digital System -->
-                    <article itemscope itemtype="https://schema.org/Offer" onclick="openPackageDetailModal('dental')"
-                        class="apple-package-card group w-full h-full p-4 sm:p-5 cursor-pointer flex flex-col justify-between reveal reveal-delay-300">
+                    <article itemscope itemtype="https://schema.org/Offer"
+                        class="apple-package-card group w-full h-full p-4 sm:p-5 flex flex-col justify-between reveal reveal-delay-300">
                         <meta itemprop="priceCurrency" data-currency-code="true" content="INR">
                         <div>
                             <p class="apple-eyebrow">
@@ -5831,12 +5845,13 @@
                             </p>
                         </div>
 
-                        <div class="mt-4 pt-3 border-t apple-divider flex items-center justify-between gap-2">
+                        <div
+                            class="apple-card-footer mt-4 pt-3 border-t apple-divider flex items-center justify-between gap-2">
                             <span class="apple-muted text-[11px] font-medium">
                                 10 services
                             </span>
-                            <button type="button" onclick="event.stopPropagation(); openPackageDetailModal('dental')"
-                                class="inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none focus-visible:underline">
+                            <button type="button" onclick="openPackageDetailModal('dental')"
+                                class="apple-card-trigger inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none">
                                 <span>View details</span>
                                 <span class="apple-action-dot" aria-hidden="true">
                                     <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
@@ -5845,6 +5860,334 @@
                         </div>
                     </article>
                 </div>
+            </div>
+        </section>
+
+        <!-- SECTION 8.5: FORGE WEBSITE DEVELOPMENT — BASIC, PRO & PREMIUM PLANS -->
+        <section id="website-development"
+            data-seo-title="Website Development Packages (Basic, Pro, Premium) | Forge Softwares"
+            data-seo-description="Explore Forge Website Development packages: Basic single-page website, Pro multi-page business website, and Premium animated motion-based website with 5 FREE custom promotional posters and 1st-year domain registration."
+            class="py-14 sm:py-20 px-4 sm:px-8 lg:px-12 bg-[#f5f5f7] text-[#1d1d1f] w-full border-b-2 border-black relative z-20"
+            style="font-family: var(--apple-font);">
+            <div class="w-full max-w-6xl mx-auto">
+
+                <!-- Header Block (Minimal, Scannable) -->
+                <div class="mb-8 sm:mb-10 pb-6 border-b border-black/10 reveal">
+                    <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-5">
+                        <div>
+                            <p class="apple-eyebrow">
+                                Forge Website Development
+                            </p>
+                            <h2 class="text-2xl sm:text-4xl lg:text-[42px] font-semibold tracking-[-0.03em] leading-[1.08] text-[#1d1d1f] mt-2"
+                                style="text-wrap: balance;">
+                                Website Development Packages.
+                            </h2>
+                            <p class="text-sm sm:text-[15px] text-[#424245] max-w-2xl mt-2.5 leading-relaxed font-normal"
+                                style="text-wrap: pretty;">
+                                Clear one-time plans from a lean single-page site to a full multi-page platform or a
+                                custom animated flagship.
+                            </p>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+                            <span
+                                class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-black/15 text-[11px] font-semibold text-[#1d1d1f]">
+                                <i data-lucide="palette" class="w-3.5 h-3.5 text-[#09090b]"></i>
+                                <span>5 FREE Custom Posters</span>
+                            </span>
+                            <span
+                                class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-black/15 text-[11px] font-semibold text-[#1d1d1f]">
+                                <i data-lucide="globe" class="w-3.5 h-3.5 text-[#09090b]"></i>
+                                <span>1st-Year Domain Included</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <dl class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-black/10 text-xs">
+                        <div>
+                            <dt class="text-[#6e6e73] mb-1">Plans</dt>
+                            <dd class="font-semibold text-[#1d1d1f]">Single &middot; Multi &middot; Animated</dd>
+                        </div>
+                        <div>
+                            <dt class="text-[#6e6e73] mb-1">Bonus Graphic Design</dt>
+                            <dd class="font-semibold text-[#1d1d1f]">5 FREE Posters (No AI)</dd>
+                        </div>
+                        <div>
+                            <dt class="text-[#6e6e73] mb-1">Domain Year 1</dt>
+                            <dd class="font-semibold text-[#1d1d1f]">Included (Standard)</dd>
+                        </div>
+                        <div>
+                            <dt class="text-[#6e6e73] mb-1">Payment</dt>
+                            <dd class="font-semibold text-[#1d1d1f]">One-time &middot; Zero Subscription</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <!-- 3-Tier Plan Comparison Grid -->
+                <div id="webdev-packages-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-5 items-stretch">
+
+                    <!-- Plan 1: Basic Website -->
+                    <article itemscope itemtype="https://schema.org/Offer"
+                        class="apple-package-card w-full h-full p-5 sm:p-6 flex flex-col justify-between reveal">
+                        <meta itemprop="priceCurrency" data-currency-code="true" content="INR">
+                        <div>
+                            <div class="flex items-center justify-between gap-2">
+                                <p class="apple-eyebrow">Single-Page &middot; One-Time</p>
+                                <span
+                                    class="px-2.5 py-0.5 rounded-full bg-black/[0.05] text-[#1d1d1f] text-[10px] font-semibold tracking-wide">
+                                    11 Inclusions
+                                </span>
+                            </div>
+                            <h3 itemprop="name" class="apple-title mt-2 text-[20px]">
+                                Basic Website
+                            </h3>
+                            <div class="mt-2.5 pb-3 border-b apple-divider">
+                                <div class="flex items-baseline gap-1.5">
+                                    <span id="packagePrice-web-basic" itemprop="price" data-price-in="₹5,000"
+                                        data-price-us="$299" class="apple-price">₹5,000</span>
+                                    <span class="apple-muted text-[11px] font-medium" data-price-in="INR"
+                                        data-price-us="USD">INR</span>
+                                </div>
+                                <p id="packageCurrency-web-basic"
+                                    data-currency-in="INR · Ideal for startups &amp; individuals"
+                                    data-currency-us="USD · Ideal for startups &amp; individuals"
+                                    class="apple-muted text-[11px] mt-1">
+                                    INR · Ideal for startups &amp; individuals
+                                </p>
+                            </div>
+                            <p itemprop="description" class="apple-body mt-3">
+                                Clean single-page website to establish your business online fast.
+                            </p>
+
+                            <ul class="mt-4 space-y-2 text-[12px] text-[#1d1d1f] font-medium">
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span>Single-page custom structure</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span>Home, About, Services &amp; Contact</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span>WhatsApp, social &amp; basic SEO</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span>1st-year domain registration free</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span><strong>5 FREE</strong> custom posters (no AI)</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span>30-day technical support</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-5 pt-4 border-t apple-divider flex items-center justify-between gap-2.5">
+                            <button type="button" onclick="openEnquiryModal('Basic Website')"
+                                class="flex-1 py-2.5 px-4 rounded-full bg-[#09090b] text-white text-[12px] font-semibold hover:bg-neutral-800 transition-colors cursor-pointer">
+                                Get Started
+                            </button>
+                            <button type="button" onclick="openPackageDetailModal('web-basic')"
+                                class="inline-flex items-center gap-1 py-2 px-3 rounded-full border border-black/15 text-[11.5px] font-semibold text-[#1d1d1f] hover:bg-black hover:text-white transition-colors cursor-pointer whitespace-nowrap">
+                                <span>Full list</span>
+                                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Plan 2: Pro Website -->
+                    <article itemscope itemtype="https://schema.org/Offer"
+                        class="apple-package-card w-full h-full p-5 sm:p-6 flex flex-col justify-between reveal reveal-delay-100">
+                        <meta itemprop="priceCurrency" data-currency-code="true" content="INR">
+                        <div>
+                            <div class="flex items-center justify-between gap-2">
+                                <p class="apple-eyebrow">Multi-Page &middot; One-Time</p>
+                                <span
+                                    class="px-2.5 py-0.5 rounded-full bg-[#09090b] text-white text-[10px] font-semibold tracking-wide">
+                                    Popular &middot; 14 Items
+                                </span>
+                            </div>
+                            <h3 itemprop="name" class="apple-title mt-2 text-[20px]">
+                                Pro Website
+                            </h3>
+                            <div class="mt-2.5 pb-3 border-b apple-divider">
+                                <div class="flex items-baseline gap-1.5">
+                                    <span id="packagePrice-web-pro" itemprop="price" data-price-in="₹15,000"
+                                        data-price-us="$599" class="apple-price">₹15,000</span>
+                                    <span class="apple-muted text-[11px] font-medium" data-price-in="INR"
+                                        data-price-us="USD">INR</span>
+                                </div>
+                                <p id="packageCurrency-web-pro" data-currency-in="INR · Ideal for growing businesses"
+                                    data-currency-us="USD · Ideal for growing businesses"
+                                    class="apple-muted text-[11px] mt-1">
+                                    INR · Ideal for growing businesses
+                                </p>
+                            </div>
+                            <p itemprop="description" class="apple-body mt-3">
+                                Multi-page business website with dedicated service pages and speed tuning.
+                            </p>
+
+                            <ul class="mt-4 space-y-2 text-[12px] text-[#1d1d1f] font-medium">
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span>Multi-page custom architecture</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span>Pro image &amp; video integration</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span>On-page SEO &amp; performance speed</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span>1st-year domain &amp; enquiry forms</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span><strong>5 FREE</strong> custom posters (no AI)</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span>30-day technical support</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-5 pt-4 border-t apple-divider flex items-center justify-between gap-2.5">
+                            <button type="button" onclick="openEnquiryModal('Pro Website')"
+                                class="flex-1 py-2.5 px-4 rounded-full bg-[#09090b] text-white text-[12px] font-semibold hover:bg-neutral-800 transition-colors cursor-pointer">
+                                Choose This Package
+                            </button>
+                            <button type="button" onclick="openPackageDetailModal('web-pro')"
+                                class="inline-flex items-center gap-1 py-2 px-3 rounded-full border border-black/15 text-[11.5px] font-semibold text-[#1d1d1f] hover:bg-black hover:text-white transition-colors cursor-pointer whitespace-nowrap">
+                                <span>Full list</span>
+                                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Plan 3: Premium Website -->
+                    <article itemscope itemtype="https://schema.org/Offer"
+                        class="apple-package-card w-full h-full p-5 sm:p-6 flex flex-col justify-between reveal reveal-delay-200">
+                        <meta itemprop="priceCurrency" data-currency-code="true" content="INR">
+                        <div>
+                            <div class="flex items-center justify-between gap-2">
+                                <p class="apple-eyebrow">Animated &middot; One-Time</p>
+                                <span
+                                    class="px-2.5 py-0.5 rounded-full bg-black/[0.05] text-[#1d1d1f] text-[10px] font-semibold tracking-wide">
+                                    17 Inclusions
+                                </span>
+                            </div>
+                            <h3 itemprop="name" class="apple-title mt-2 text-[20px]">
+                                Premium Website
+                            </h3>
+                            <div class="mt-2.5 pb-3 border-b apple-divider">
+                                <div class="flex items-baseline gap-1.5">
+                                    <span id="packagePrice-web-premium" itemprop="price" data-price-in="₹35,000"
+                                        data-price-us="$1,500" class="apple-price">₹35,000</span>
+                                    <span class="apple-muted text-[11px] font-medium" data-price-in="INR"
+                                        data-price-us="USD">INR</span>
+                                </div>
+                                <p id="packageCurrency-web-premium"
+                                    data-currency-in="INR · Flagship animated experience"
+                                    data-currency-us="USD · Flagship animated experience"
+                                    class="apple-muted text-[11px] mt-1">
+                                    INR · Flagship animated experience
+                                </p>
+                            </div>
+                            <p itemprop="description" class="apple-body mt-3">
+                                Custom motion-based website with fluid transitions and flagship visual depth.
+                            </p>
+
+                            <ul class="mt-4 space-y-2 text-[12px] text-[#1d1d1f] font-medium">
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span>Custom motion &amp; scroll effects</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span>Micro-interactions &amp; layered UI</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span>Advanced speed &amp; UX QA testing</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span>1st-year domain &amp; full SEO setup</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span><strong>5 FREE</strong> custom posters (no AI)</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] mt-0.5 shrink-0"></i>
+                                    <span>30-day technical support</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-5 pt-4 border-t apple-divider flex items-center justify-between gap-2.5">
+                            <button type="button" onclick="openEnquiryModal('Premium Website')"
+                                class="flex-1 py-2.5 px-4 rounded-full bg-[#09090b] text-white text-[12px] font-semibold hover:bg-neutral-800 transition-colors cursor-pointer">
+                                Get Started
+                            </button>
+                            <button type="button" onclick="openPackageDetailModal('web-premium')"
+                                class="inline-flex items-center gap-1 py-2 px-3 rounded-full border border-black/15 text-[11.5px] font-semibold text-[#1d1d1f] hover:bg-black hover:text-white transition-colors cursor-pointer whitespace-nowrap">
+                                <span>Full list</span>
+                                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- Complimentary Graphic Design & Payment Conditions (Concise 2-Card Row) -->
+                <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5 reveal">
+                    <div class="rounded-2xl bg-white border border-black/15 p-5 sm:p-6 shadow-sm">
+                        <p class="apple-eyebrow">Complimentary Graphic Design</p>
+                        <h3 class="text-base sm:text-lg font-semibold text-[#1d1d1f] mt-1.5">
+                            5 FREE Custom Promotional Posters
+                        </h3>
+                        <ul class="mt-3 space-y-1.5 text-[12.5px] text-[#424245] leading-relaxed">
+                            <li>&bull; Included complimentary with Basic, Pro &amp; Premium plans.</li>
+                            <li>&bull; Designed manually by Forge Softwares &mdash; zero AI artwork or templates.</li>
+                            <li>&bull; Tailored to your launch promos; additional design work quoted separately.</li>
+                        </ul>
+                    </div>
+
+                    <div
+                        class="rounded-2xl bg-white border border-black/15 p-5 sm:p-6 shadow-sm flex flex-col justify-between gap-4">
+                        <div>
+                            <p class="apple-eyebrow">Pricing &amp; Payment Terms</p>
+                            <h3 class="text-base sm:text-lg font-semibold text-[#1d1d1f] mt-1.5">
+                                Simple One-Time Engagement
+                            </h3>
+                            <ul class="mt-3 space-y-1.5 text-[12.5px] text-[#424245] leading-relaxed">
+                                <li>&bull; One-time development fee; no monthly subscription for listed inclusions.</li>
+                                <li>&bull; 1st-year standard domain included (subject to availability); renewal is
+                                    client&apos;s responsibility.</li>
+                                <li>&bull; Hosting, paid third-party tools, or extra scope billed separately if needed.
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="pt-3 border-t border-black/10 flex flex-wrap items-center justify-between gap-3">
+                            <span class="text-[11.5px] font-medium text-[#6e6e73]">Need help picking a plan?</span>
+                            <button type="button" onclick="openEnquiryModal('Website Development Consultation')"
+                                class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#09090b] text-white text-[12px] font-semibold hover:bg-neutral-800 transition-colors cursor-pointer">
+                                <span>Discuss Your Project</span>
+                                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </section>
 
@@ -5965,7 +6308,13 @@
                                     target="_blank" rel="noopener noreferrer"
                                     class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg border border-black hover:bg-black hover:text-white transition-all"
                                     aria-label="Instagram (@forgesoftwares_)">
-                                    <i class="fa-brands fa-instagram text-xs"></i>
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                                    </svg>
                                     <span class="font-bold">@forgesoftwares_</span>
                                 </a>
                             </div>
@@ -6076,6 +6425,7 @@
                         <li><a href="#manifesto">Our Manifesto</a></li>
                         <li><a href="#roadmap">Project Roadmap</a></li>
                         <li><a href="#packages-services">Packages / Services</a></li>
+                        <li><a href="#website-development">Website Packages</a></li>
                         <li><a href="#about">About</a></li>
                         <li><a href="#contact">Contact</a></li>
                     </ul>
@@ -6149,7 +6499,7 @@
 
     <!-- ENQUIRY MODAL -->
     <div id="enquiryModal"
-        class="fixed top-0 left-0 w-full h-[100dvh] bg-black/90 z-[9999] hidden flex-col items-center justify-center p-3 sm:p-4 backdrop-blur-xl transition-opacity duration-300 opacity-0 overflow-hidden"
+        class="fixed top-0 left-0 w-full h-[100dvh] bg-black/90 z-[9999] hidden flex-col items-center justify-center p-3 sm:p-4 backdrop-blur-md transition-opacity duration-300 opacity-0 overflow-hidden"
         role="dialog" aria-modal="true" aria-labelledby="enquiryTitle">
         <div class="card-light-contrast bg-white max-w-md w-[95%] sm:w-full max-h-[92dvh] flex flex-col relative shadow-2xl transform scale-95 transition-transform duration-300 mx-auto border-2 border-black"
             id="enquiryContent">
@@ -6198,6 +6548,11 @@
                                 </option>
                                 <option value="Forge Gym Automation System">Forge Gym Automation System</option>
                                 <option value="Forge Dental Clinic Digital System">Forge Dental Clinic Digital System
+                                </option>
+                                <option value="Basic Website">Basic Website (Single-Page)</option>
+                                <option value="Pro Website">Pro Website (Multi-Page)</option>
+                                <option value="Premium Website">Premium Website (Animated)</option>
+                                <option value="Website Development Consultation">Website Development Consultation
                                 </option>
                             </select>
                             <div
@@ -6318,7 +6673,7 @@
 
     <!-- SUCCESS CONFIRMATION MODAL -->
     <div id="successModal"
-        class="fixed top-0 left-0 w-full h-[100dvh] bg-black/90 z-[9999] hidden flex-col items-center justify-center p-3 sm:p-4 backdrop-blur-xl transition-opacity duration-300 opacity-0 overflow-hidden"
+        class="fixed top-0 left-0 w-full h-[100dvh] bg-black/90 z-[9999] hidden flex-col items-center justify-center p-3 sm:p-4 backdrop-blur-md transition-opacity duration-300 opacity-0 overflow-hidden"
         role="dialog" aria-modal="true" aria-labelledby="successTitle">
         <div class="card-light-contrast bg-white max-w-md w-[95%] sm:w-full p-6 sm:p-10 text-center transform scale-95 transition-transform duration-300 mx-auto border-2 border-black"
             id="successContent">
@@ -6342,7 +6697,7 @@
 
     <!-- BLOG MODAL (CLAUDE WEBSITE EDITORIAL STYLING & FULL MOBILE FLUIDITY) -->
     <div id="blogModal"
-        class="fixed top-0 left-0 w-full h-[100dvh] bg-black/80 z-[9999] hidden flex-col items-center justify-center p-0 sm:p-4 md:p-6 backdrop-blur-xl transition-opacity duration-300 opacity-0 overflow-hidden mobile-fullscreen-modal"
+        class="fixed top-0 left-0 w-full h-[100dvh] bg-black/80 z-[9999] hidden flex-col items-center justify-center p-0 sm:p-4 md:p-6 backdrop-blur-md transition-opacity duration-300 opacity-0 overflow-hidden mobile-fullscreen-modal"
         role="dialog" aria-modal="true" aria-labelledby="blogHeaderTitle">
         <div class="bg-[#faf9f5] text-[#1f1e1d] w-full h-full sm:h-auto sm:max-h-[92dvh] sm:max-w-5xl md:max-w-6xl flex flex-col relative shadow-[0_24px_80px_rgba(20,20,19,0.25)] transform scale-95 transition-transform duration-300 mx-auto border-0 sm:border border-[#e8e6df] overflow-hidden rounded-none sm:rounded-3xl mobile-fullscreen-dialog overscroll-contain"
             id="blogContent">
@@ -6534,13 +6889,13 @@
                                         </span>
                                         <span class="text-[#73726c] shrink-0">4 min read</span>
                                     </div>
-                                    <h4
+                                    <h3
                                         class="text-base sm:text-lg font-claude-serif font-normal text-[#1f1e1d] tracking-tight group-hover:text-[#c96442] transition-colors leading-snug">
                                         <a href="#blog/how-qr-menus-are-changing-restaurants"
                                             onclick="event.preventDefault();">How Digital Menus and QR Codes Are
                                             Changing
                                             Restaurant Experiences</a>
-                                    </h4>
+                                    </h3>
                                     <p class="text-[#4d4c47] text-xs leading-relaxed font-claude-sans">
                                         Learn how digital menus and QR codes help restaurants present their menus,
                                         update prices and make information easier for customers to access.
@@ -6570,12 +6925,12 @@
                                         </span>
                                         <span class="text-[#73726c] shrink-0">4 min read</span>
                                     </div>
-                                    <h4
+                                    <h3
                                         class="text-base sm:text-lg font-claude-serif font-normal text-[#1f1e1d] tracking-tight group-hover:text-[#c96442] transition-colors leading-snug">
                                         <a href="#blog/how-gym-automation-simplifies-membership-management"
                                             onclick="event.preventDefault();">How Gym Automation Can Simplify Membership
                                             Management</a>
-                                    </h4>
+                                    </h3>
                                     <p class="text-[#4d4c47] text-xs leading-relaxed font-claude-sans">
                                         Discover how gym automation can help fitness centres manage enquiries, welcome
                                         new members and organise membership reminders.
@@ -6604,12 +6959,12 @@
                                         </span>
                                         <span class="text-[#73726c] shrink-0">4 min read</span>
                                     </div>
-                                    <h4
+                                    <h3
                                         class="text-base sm:text-lg font-claude-serif font-normal text-[#1f1e1d] tracking-tight group-hover:text-[#c96442] transition-colors leading-snug">
                                         <a href="#blog/why-real-estate-businesses-need-a-website"
                                             onclick="event.preventDefault();">Why Real Estate Businesses Need a
                                             Professional Property Website</a>
-                                    </h4>
+                                    </h3>
                                     <p class="text-[#4d4c47] text-xs leading-relaxed font-claude-sans">
                                         Learn how a professional real estate website helps agencies showcase properties,
                                         organise listings and capture enquiries from potential buyers.
@@ -7257,6 +7612,570 @@
                         </button>
                     </div>
                 </div>
+
+                <!-- Detail Panel 5: Basic Website -->
+                <div id="pkgDetail-web-basic" class="hidden" style="font-family: var(--apple-font);">
+                    <div class="pb-5 pr-10 border-b border-black/10">
+                        <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#6e6e73]">
+                            Website Development &middot; Single-Page Plan
+                        </p>
+                        <div class="mt-2 flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2">
+                            <h3 class="font-serif text-2xl sm:text-3xl font-normal tracking-tight text-[#1d1d1f]">
+                                Basic Website
+                            </h3>
+                            <div class="shrink-0 sm:text-right">
+                                <span id="pkgModalPrice-web-basic" data-price-in="₹5,000" data-price-us="$299"
+                                    class="text-2xl sm:text-3xl font-semibold tracking-tight tabular-nums text-[#000000]">₹5,000</span>
+                                <p data-currency-in="INR · One-time payment" data-currency-us="USD · One-time payment"
+                                    class="text-xs font-medium text-[#6e6e73] mt-0.5 whitespace-nowrap">
+                                    INR · One-time payment
+                                </p>
+                            </div>
+                        </div>
+                        <p class="mt-3 text-[13.5px] text-[#424245] leading-relaxed">
+                            A focused single-page website built for individuals, startups and small businesses ready to
+                            go live cleanly without complexity.
+                        </p>
+                    </div>
+
+                    <div class="mt-5">
+                        <h4 class="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6e6e73] mb-3">
+                            What's Included (11 Inclusions)
+                        </h4>
+                        <ul class="divide-y divide-black/[0.06] text-[13px]">
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Single-Page Professional Website</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Streamlined one-page layout presenting your business clearly and concisely.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Custom Website Structure</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Tailored section sequence suited to your industry and goals.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Core Business Sections</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Home, About, Services and Contact sections integrated cleanly.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Mobile &amp; Desktop Responsive</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Adapts cleanly across smartphones, tablets and desktop screens.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Contact &amp; WhatsApp Integration</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Direct WhatsApp chat link and clear customer contact actions.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Images &amp; Content Integration</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Business photography and brand copy integrated cleanly across sections.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Basic SEO Setup</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Essential meta tags and clean semantic structure (no guaranteed rankings).
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Social Media Integration</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Direct links connecting visitors to your active social profiles.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Free Domain (1st Year)</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Standard domain registration included for Year 1, subject to availability; renewal
+                                    is client&apos;s responsibility.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>5 FREE Custom Promo Posters</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Manually designed custom posters by Forge Softwares (zero AI-generated artwork);
+                                    extra posters quoted separately.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>30-Day Technical Support</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Post-delivery technical assistance for 30 days.
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div
+                        class="mt-6 pt-5 border-t border-black/10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                        <p class="text-xs font-medium text-[#6e6e73]">
+                            One-time payment &middot; Hosting, paid third-party tools &amp; extra scope separate if not
+                            included.
+                        </p>
+                        <button type="button" onclick="requestPackageFromModal('Basic Website')"
+                            class="inline-flex items-center justify-center py-2.5 px-6 rounded-full bg-[#09090b] text-white text-xs sm:text-[13px] font-semibold tracking-wide hover:bg-neutral-800 transition-colors cursor-pointer whitespace-nowrap">
+                            Get Started
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Detail Panel 6: Pro Website -->
+                <div id="pkgDetail-web-pro" class="hidden" style="font-family: var(--apple-font);">
+                    <div class="pb-5 pr-10 border-b border-black/10">
+                        <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#6e6e73]">
+                            Website Development &middot; Multi-Page Plan
+                        </p>
+                        <div class="mt-2 flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2">
+                            <h3 class="font-serif text-2xl sm:text-3xl font-normal tracking-tight text-[#1d1d1f]">
+                                Pro Website
+                            </h3>
+                            <div class="shrink-0 sm:text-right">
+                                <span id="pkgModalPrice-web-pro" data-price-in="₹15,000" data-price-us="$599"
+                                    class="text-2xl sm:text-3xl font-semibold tracking-tight tabular-nums text-[#000000]">₹15,000</span>
+                                <p data-currency-in="INR · One-time payment" data-currency-us="USD · One-time payment"
+                                    class="text-xs font-medium text-[#6e6e73] mt-0.5 whitespace-nowrap">
+                                    INR · One-time payment
+                                </p>
+                            </div>
+                        </div>
+                        <p class="mt-3 text-[13.5px] text-[#424245] leading-relaxed">
+                            A complete multi-page website built for growing businesses that need dedicated pages for
+                            services, media and customer enquiries.
+                        </p>
+                    </div>
+
+                    <div class="mt-5">
+                        <h4 class="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6e6e73] mb-3">
+                            What's Included (14 Inclusions)
+                        </h4>
+                        <ul class="divide-y divide-black/[0.06] text-[13px]">
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Multi-Page Custom Website</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Dedicated multi-page architecture giving your services room to breathe.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Core &amp; Additional Pages</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Home, About, Services, Contact plus additional business pages as agreed.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Image &amp; Video Integration</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Clean media integration highlighting products, visuals and explainer videos.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Custom Page Structures</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Tailored layouts shaped around each page&apos;s purpose and content.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Mobile &amp; Desktop Responsive</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Responsive behaviour tested across smartphones, tablets and desktop browsers.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Contact Forms &amp; Enquiries</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Functional contact and enquiry forms capturing client leads smoothly.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>WhatsApp Integration</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Direct WhatsApp messaging points from key pages and actions.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Social Media Integration</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Unified links connecting customers with your brand&apos;s social channels.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>On-Page SEO Setup</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Structured titles, headings and descriptions per page (no guaranteed rankings).
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Search-Friendly Structure</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Logical navigation hierarchy engineered for clean discoverability.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Performance Optimisation</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Lean assets and speed tuning for smooth browsing across connections.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Free Domain (1st Year)</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Standard domain registration included for Year 1, subject to availability; renewal
+                                    is client&apos;s responsibility.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>5 FREE Custom Promo Posters</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Manually designed custom posters by Forge Softwares (zero AI-generated artwork);
+                                    extra posters quoted separately.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>30-Day Technical Support</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Post-delivery technical assistance for 30 days.
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div
+                        class="mt-6 pt-5 border-t border-black/10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                        <p class="text-xs font-medium text-[#6e6e73]">
+                            One-time payment &middot; Hosting, paid third-party tools &amp; extra scope separate if not
+                            included.
+                        </p>
+                        <button type="button" onclick="requestPackageFromModal('Pro Website')"
+                            class="inline-flex items-center justify-center py-2.5 px-6 rounded-full bg-[#09090b] text-white text-xs sm:text-[13px] font-semibold tracking-wide hover:bg-neutral-800 transition-colors cursor-pointer whitespace-nowrap">
+                            Choose This Package
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Detail Panel 7: Premium Website -->
+                <div id="pkgDetail-web-premium" class="hidden" style="font-family: var(--apple-font);">
+                    <div class="pb-5 pr-10 border-b border-black/10">
+                        <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#6e6e73]">
+                            Website Development &middot; Animated &amp; Motion-Based Plan
+                        </p>
+                        <div class="mt-2 flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2">
+                            <h3 class="font-serif text-2xl sm:text-3xl font-normal tracking-tight text-[#1d1d1f]">
+                                Premium Website
+                            </h3>
+                            <div class="shrink-0 sm:text-right">
+                                <span id="pkgModalPrice-web-premium" data-price-in="₹35,000" data-price-us="$1,500"
+                                    class="text-2xl sm:text-3xl font-semibold tracking-tight tabular-nums text-[#000000]">₹35,000</span>
+                                <p data-currency-in="INR · One-time payment" data-currency-us="USD · One-time payment"
+                                    class="text-xs font-medium text-[#6e6e73] mt-0.5 whitespace-nowrap">
+                                    INR · One-time payment
+                                </p>
+                            </div>
+                        </div>
+                        <p class="mt-3 text-[13.5px] text-[#424245] leading-relaxed">
+                            Our flagship animated and motion-based website package for brands that demand fluid
+                            choreography, visual depth and standout engineering.
+                        </p>
+                    </div>
+
+                    <div class="mt-5">
+                        <h4 class="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6e6e73] mb-3">
+                            What's Included (17 Inclusions)
+                        </h4>
+                        <ul class="divide-y divide-black/[0.06] text-[13px]">
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Custom Animated Website</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Fully custom animated and motion-based web experience tailored to your brand.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Smooth Motion Flow</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Cohesive scroll choreography and visual continuity across sections.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Interactive Micro-Interactions</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Responsive hover states, transitions and purposeful tactile interactions.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Custom UI/UX Architecture</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Bespoke modern interface layout engineered for clarity and visual prestige.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Multi-Page / Modular Layout</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Modular multi-page structure built to showcase complex offerings cleanly.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Visual Depth &amp; Animated Layers</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Multi-layer depth cards and interactive showcase components.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Mobile &amp; Desktop Motion Fit</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Motion choreography tuned for both high-refresh desktops and mobile devices.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>High-Conversion CTA Flow</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Clear enquiry pathways encouraging visitors to request quotes and calls.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Forms &amp; Priority WhatsApp</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Integrated contact forms paired with direct WhatsApp priority buttons.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Social Media Integration</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Clean linking across all active social channels.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Full Rich Media Integration</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Integrated photography, product visuals, video embeds and motion layers.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>On-Page SEO Setup</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Clean metadata, semantic hierarchy and structured markup (no guaranteed rankings).
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Advanced Performance Tuning</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    GPU-composited animations and optimised loading for smooth framerates.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Cross-Device Pre-Launch QA</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Comprehensive layout, interaction and motion verification before go-live.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>Free Domain (1st Year)</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Standard domain registration included for Year 1, subject to availability; renewal
+                                    is client&apos;s responsibility.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>5 FREE Custom Promo Posters</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Manually designed custom posters by Forge Softwares (zero AI-generated artwork);
+                                    extra posters quoted separately.
+                                </span>
+                            </li>
+                            <li
+                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#1d1d1f]">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 text-[#09090b] shrink-0"></i>
+                                    <span>30-Day Technical Support</span>
+                                </span>
+                                <span class="pl-6 sm:pl-0 text-[#424245] leading-snug">
+                                    Dedicated post-launch technical assistance for 30 days.
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div
+                        class="mt-6 pt-5 border-t border-black/10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                        <p class="text-xs font-medium text-[#6e6e73]">
+                            One-time payment &middot; Hosting, paid third-party tools &amp; extra scope separate if not
+                            included.
+                        </p>
+                        <button type="button" onclick="requestPackageFromModal('Premium Website')"
+                            class="inline-flex items-center justify-center py-2.5 px-6 rounded-full bg-[#09090b] text-white text-xs sm:text-[13px] font-semibold tracking-wide hover:bg-neutral-800 transition-colors cursor-pointer whitespace-nowrap">
+                            Get Started
+                        </button>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
@@ -7457,7 +8376,7 @@
                 symbol: "₹",
                 flag: "🇮🇳",
                 label: "India (₹ INR)",
-                heroStart: "₹8,500",
+                heroStart: "₹5,000",
                 countryName: "India",
                 prices: {
                     restaurantDigitalSystem: "₹15,000",
@@ -7467,7 +8386,10 @@
                     gymAutomationSystem: "₹8,500",
                     gymCurrencyNote: "INR · 30-day technical support",
                     dentalClinicDigitalSystem: "₹42,500",
-                    dentalCurrencyNote: "INR · 30-day technical support"
+                    dentalCurrencyNote: "INR · 30-day technical support",
+                    webBasic: "₹5,000",
+                    webPro: "₹15,000",
+                    webPremium: "₹35,000"
                 }
             },
             US: {
@@ -7486,7 +8408,10 @@
                     gymAutomationSystem: "$99",
                     gymCurrencyNote: "USD · 30-day technical support",
                     dentalClinicDigitalSystem: "$499",
-                    dentalCurrencyNote: "USD · 30-day technical support"
+                    dentalCurrencyNote: "USD · 30-day technical support",
+                    webBasic: "$299",
+                    webPro: "$599",
+                    webPremium: "$1,500"
                 }
             }
         };
@@ -7548,6 +8473,15 @@
 
             const dentalCurrencyEl = document.getElementById("packageCurrency-dental");
             if (dentalCurrencyEl) dentalCurrencyEl.textContent = regData.prices.dentalCurrencyNote;
+
+            const webBasicEl = document.getElementById("packagePrice-web-basic");
+            if (webBasicEl) webBasicEl.textContent = regData.prices.webBasic;
+
+            const webProEl = document.getElementById("packagePrice-web-pro");
+            if (webProEl) webProEl.textContent = regData.prices.webPro;
+
+            const webPremiumEl = document.getElementById("packagePrice-web-premium");
+            if (webPremiumEl) webPremiumEl.textContent = regData.prices.webPremium;
 
             const heroStartEl = document.getElementById("heroStartingPrice");
             if (heroStartEl) heroStartEl.textContent = regData.heroStart;
@@ -7707,63 +8641,6 @@
             const navbarEl = document.querySelector('.navbar');
             let lastScrollState = false;
 
-            const roiTierSelect = document.getElementById('roiTierSelect');
-            const roiSpeedRange = document.getElementById('roiSpeedRange');
-            const roiSpeedVal = document.getElementById('roiSpeedVal');
-            const calcFinalVal = document.getElementById('calcFinalVal');
-            const calcTotalSummary = document.getElementById('calcTotalSummary');
-            const calcAdvanceVal = document.getElementById('calcAdvanceVal');
-            const calcBalanceVal = document.getElementById('calcBalanceVal');
-
-            const pricingConfig = {
-                basic: { price: 7999 },
-                starter: { price: 7999 },
-                pro: { price: 24999 },
-                premium: { price: 49999 }
-            };
-
-            function calculateProjectEstimate() {
-                if (!roiTierSelect) return;
-                const tier = roiTierSelect.value || 'pro';
-                const tierData = pricingConfig[tier] || pricingConfig.pro;
-                const totalCost = tierData.price;
-                const advance = Math.round(totalCost * 0.4);
-                const balance = totalCost - advance;
-
-                if (calcFinalVal) calcFinalVal.textContent = `₹${totalCost.toLocaleString('en-IN')}`;
-                if (calcTotalSummary) calcTotalSummary.textContent = `₹${totalCost.toLocaleString('en-IN')}`;
-                if (calcAdvanceVal) calcAdvanceVal.textContent = `₹${advance.toLocaleString('en-IN')}`;
-                if (calcBalanceVal) calcBalanceVal.textContent = `₹${balance.toLocaleString('en-IN')}`;
-
-                if (roiSpeedRange) {
-                    const min = parseFloat(roiSpeedRange.min) || 1;
-                    const max = parseFloat(roiSpeedRange.max) || 30;
-                    const val = parseFloat(roiSpeedRange.value) || 14;
-                    const pct = ((val - min) / (max - min)) * 100;
-                    roiSpeedRange.style.setProperty('--range-progress', `${pct}%`);
-                }
-
-                if (roiSpeedVal && roiSpeedRange) {
-                    const days = parseInt(roiSpeedRange.value, 10);
-                    roiSpeedVal.textContent = days <= 3 ? `${days} Day(s) Express Rush` : `${days} Days Standard`;
-
-                    const calcStatusVal = document.getElementById('calcStatusVal');
-                    if (calcStatusVal) {
-                        if (days <= 3) {
-                            calcStatusVal.innerHTML = '<span class="text-amber-400 font-extrabold">⚡ Express Rush Priority (Sub-72h SLA)</span>';
-                        } else if (days <= 7) {
-                            calcStatusVal.innerHTML = '<span class="text-cyan-300 font-extrabold">⚡ Fast-Track Queue</span>';
-                        } else {
-                            calcStatusVal.innerHTML = '<span class="text-white font-extrabold">Standard One-Time Rate</span>';
-                        }
-                    }
-                }
-            }
-
-            if (roiTierSelect) roiTierSelect.addEventListener('change', calculateProjectEstimate);
-            if (roiSpeedRange) roiSpeedRange.addEventListener('input', calculateProjectEstimate);
-            calculateProjectEstimate();
-
             // Unified SEO Document Metadata Sync Helper
             const metaTitleEl = document.querySelector('meta[name="title"]');
             const metaDescEl = document.querySelector('meta[name="description"]');
@@ -7882,6 +8759,10 @@
                         'Forge Real Estate Digital System': 'Forge Real Estate Digital System',
                         'Forge Gym Automation System': 'Forge Gym Automation System',
                         'Forge Dental Clinic Digital System': 'Forge Dental Clinic Digital System',
+                        'Basic Website': 'Basic Website',
+                        'Pro Website': 'Pro Website',
+                        'Premium Website': 'Premium Website',
+                        'Website Development Consultation': 'Website Development Consultation',
                         pro: 'Consultation Call'
                     };
                     contextField.value = contextMap[preferredInterest] || preferredInterest || 'Consultation Call';
@@ -7927,7 +8808,10 @@
                     'restaurant': document.getElementById('pkgDetail-restaurant'),
                     'real-estate': document.getElementById('pkgDetail-real-estate'),
                     'gym': document.getElementById('pkgDetail-gym'),
-                    'dental': document.getElementById('pkgDetail-dental')
+                    'dental': document.getElementById('pkgDetail-dental'),
+                    'web-basic': document.getElementById('pkgDetail-web-basic'),
+                    'web-pro': document.getElementById('pkgDetail-web-pro'),
+                    'web-premium': document.getElementById('pkgDetail-web-premium')
                 };
                 Object.entries(panels).forEach(([key, panel]) => {
                     if (panel) panel.classList.toggle('hidden', key !== pkgKey);
